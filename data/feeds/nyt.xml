@@ -6,8 +6,8 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 22:40:38 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 22:19:08 +0000</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:49:43 +0000</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 06:00:05 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -20,7 +20,7 @@
       
       <description>Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.</description>
       <dc:creator>John Ismay, Marisela Cruz and Abbie VanSickle</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 22:14:57 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 00:31:13 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hasan, Nidal Malik</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Fort Hood Shooting (2009)</category>
@@ -31,20 +31,46 @@
       
     </item>
     <item>
-      <title>Military’s Firing Squad Follows a Contentious Period of Executions in U.S.</title>
-      <link>https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html</guid>
+      <title>The Firing Squad Execution of the Fort Hood Killer</title>
+      <link>https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html</guid>
       
-      <description>The botched execution of Christa Pike has renewed the focus on capital punishment across the country.</description>
-      <dc:creator>Nicholas Bogel-Burroughs</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 22:19:08 +0000</pubDate>
+      <description>A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.</description>
+      <dc:creator>Pooja Salhotra and Marisela Cruz</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 01:00:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fort Hood (Tex)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hasan, Nidal Malik</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Muslims and Islam</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Fort Hood Shooting (2009)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>George Walker IV/Associated Press</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hasan, Nidal Malik</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fort Hood (Tex)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Callaghan O'Hare/Reuters</media:credit>
+      
+    </item>
+    <item>
+      <title>Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood</title>
+      <link>https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html</guid>
+      
+      <description>Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.</description>
+      <dc:creator>Pooja Salhotra and Marisela Cruz</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 03:49:52 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fort Hood Shooting (2009)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hasan, Nidal Malik</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fort Hood (Tex)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Killeen (Tex)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Brandon Bell/Getty Images</media:credit>
       
     </item>
     <item>
@@ -100,43 +126,38 @@
       
     </item>
     <item>
-      <title>U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous</title>
-      <link>https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html</guid>
+      <title>Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election</title>
+      <link>https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html</guid>
       
-      <description>Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.</description>
-      <dc:creator>Jeanna Smialek</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 05:01:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Productivity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Anxiety and Stress</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Andrew Testa for The New York Times</media:credit>
+      <description>A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.</description>
+      <dc:creator>Tim Balk</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 00:56:38 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Wisconsin</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Jamie Kelter Davis for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Sympathy and Indignation in China After Huang’s Grilling in Congress</title>
-      <link>https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html</guid>
+      <title>China Tested a Space-Based Weapon, U.S. Official Says</title>
+      <link>https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html</guid>
       
-      <description>Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.</description>
-      <dc:creator>Lily Kuo</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 09:55:43 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <description>Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.</description>
+      <dc:creator>Julian E. Barnes, William J. Broad and Zeyi Yang</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 00:43:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Meink, Troy E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Kevin Frayer/Getty Images</media:credit>
       
     </item>
     <item>
@@ -159,6 +180,27 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05dc-threats-PROMO-mpwq/05dc-threats-PROMO-mpwq-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Salwan Georges for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients</title>
+      <link>https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html</guid>
+      
+      <description>In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.</description>
+      <dc:creator>Sharon LaFraniere and Kenneth P. Vogel</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 23:47:23 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Amnesties, Commutations and Pardons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">MGM Grand</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Biden, Joseph R Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bolton, John R</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Money Laundering</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Chase Stevens/Las Vegas Review-Journal, via Getty Images</media:credit>
+      
     </item>
     <item>
       <title>Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.</title>
@@ -195,63 +237,63 @@
       <media:credit>Philip Montgomery for The New York Times</media:credit>
     </item>
     <item>
-      <title>The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.</title>
-      <link>https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html</guid>
+      <title>Donate This Holiday Season: Victims of Lead Pollution Need Your Help</title>
+      <link>https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html</guid>
       
-      <description>A White House that will sabotage a government abroad may well subvert democracy at home.</description>
-      <dc:creator>Tim Weiner</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 12:00:25 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Wild Horse Nine (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McDonagh, Martin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Malkovich, John</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rockwell, Sam</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Easter Island</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coups D'Etat and Attempted Coups D'Etat</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Allende, Salvador</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pinochet Ugarte, Augusto</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Central Intelligence Agency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kissinger, Henry A</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US Strikes on Alleged Drug Traffickers (2025- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <description>Lead is still poisoning the developing world.</description>
+      <dc:creator>David Wallace-Wells</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 06:00:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Lead</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philanthropy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Developing Countries</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hazardous and Toxic Substances</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GiveWell</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Agency for International Development</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pollution</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/opinion/06wallace-wells-givingguide/06wallace-wells-givingguide-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Lennard Kok</media:credit>
     </item>
     <item>
-      <title>Grand Theft Chips</title>
-      <link>https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html</guid>
+      <title>The Real Way A.I. Is Going to Ruin Our Lives</title>
+      <link>https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html</guid>
       
-      <description>Congress awakens to critique the merger of Huang &amp; Huang.</description>
-      <dc:creator>Maureen Dowd</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 18:01:47 +0000</pubDate>
+      <description>Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.</description>
+      <dc:creator>Ben Tarnoff</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 21:54:56 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05dowd-hpjq/05dowd-hpjq-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Mark Peterson for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberattacks and Hackers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Phishing (Computer Fraud)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DeepSeek Artificial Intelligence Co Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Friendship</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Impostors (Criminal)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Melville, Herman</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/04/opinion/04tarnoff-still/04tarnoff-still-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Mathieu Labrecque</media:credit>
     </item>
     <item>
-      <title>Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing</title>
-      <link>https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html</guid>
+      <title>Man Dies A Week After Subway Attack, Family Says</title>
+      <link>https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html</guid>
       
-      <description>In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.</description>
-      <dc:creator>Hurubie Meko</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 20:23:11 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assassinations and Attempted Assassinations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <description>The man, Liang Jiecai, 42, was attacked last month by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.</description>
+      <dc:creator>Miles G. Cohen</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 02:39:28 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">UnitedHealth Group Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mangione, Luigi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thompson, Brian (1974-2024)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Midtown Area (Manhattan, NY)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/05/multimedia/05met-mangione-memo-topart-01-fjwb/05met-mangione-memo-topart-01-fjwb-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Pool photo by David Dee Delgado</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brooklyn (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/04met-subway-attack-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <media:credit>Jimmy Wu</media:credit>
       
     </item>
   </channel>
