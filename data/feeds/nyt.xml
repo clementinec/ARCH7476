@@ -6,431 +6,417 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 11:40:05 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 11:38:21 +0000</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:16:59 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 03:10:58 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
     <item>
-      <title>He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.</title>
-      <link>https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html</guid>
+      <title>Before Iran War, Top Commander Pushed for More Planning in Secret Message</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html</guid>
       
-      <description>Plans for an Orthodox Jewish prayer service, or minyan, at a suburban Ohio home led to a local dispute that has landed at the Supreme Court.</description>
-      <dc:creator>Yair Rosenberg</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:00:43 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Jews and Judaism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Religion-State Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Orthodox Judaism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ohio</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09nat-ohio-minyan-jwgz/09nat-ohio-minyan-jwgz-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Daniel Lozada for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Supreme Court to Hear Challenge to Rapid Third-Country Deportations</title>
-      <link>https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html</guid>
-      
-      <description>The justices will consider whether the Trump administration must give people a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.</description>
-      <dc:creator>Abbie VanSickle</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:03:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <description>The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.</description>
+      <dc:creator>Adam Entous, Jonathan Swan, Eric Schmitt, Maggie Haberman and Helene Cooper</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:04:01 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Torture</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Joint Chiefs of Staff</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Caine, John Daniel (1968- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cooper, Brad (1967- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Sudan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">El Salvador</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-scotus-deport-vcqj/09dc-scotus-deport-vcqj-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Mayela Lopez/Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>What to Know About Trump’s Third-Country Deportations</title>
-      <link>https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html</guid>
-      
-      <description>The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.</description>
-      <dc:creator>Madeleine Ngo</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:01:14 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Organization for Migration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/08/24/multimedia/09scotus-deport-WTK/24int-liberia-2-jkgb-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Matthew Jacobs/Agence France-Presse — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Trump Wrote Directly to Fed Officials to Push for Lower Rates</title>
-      <link>https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html</guid>
-      
-      <description>President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.</description>
-      <dc:creator>Colby Smith and Maggie Haberman</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 03:57:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Interest Rates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Economy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cook, Lisa D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Harp, Natalie J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pulte, William J (1988- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1585" medium="image" url="https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg" width="1585"/>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-iran-planning-top-mtjb/09dc-iran-planning-top-mtjb-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Pete Marovich for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>What to Watch at the Federal Reserve’s December Meeting</title>
-      <link>https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html</guid>
+      <title>Iran Shuts Down to Contend With Flu and Energy Crisis</title>
+      <link>https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html</guid>
       
-      <description>The central bank is widely expected to raise interest rates again at its final gathering of the year.</description>
+      <description>The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.</description>
+      <dc:creator>Yeganeh Torbati and Sanam Mahoozi</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 16:46:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Agence France-Presse — Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>FBI Director Kash Patel Stops in Russia for a Mystery Visit</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html</guid>
+      
+      <description>The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.</description>
+      <dc:creator>Glenn Thrush, Julian E. Barnes, Alan Feuer and Adam Goldman</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:21:40 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Central Intelligence Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Security Service</category>
+      <media:content height="1568" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/dc-fbi-qmwg/dc-fbi-qmwg-mediumSquareAt3X.jpg" width="1568"/>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools</title>
+      <link>https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html</guid>
+      
+      <description>The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.</description>
+      <dc:creator>Michael C. Bender</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 01:44:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Accreditation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law Schools</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Aid (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legal Profession</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Student Loans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Bar Assn</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Education Department (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McMahon, Linda E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diversity Initiatives</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Jamie Kelter Davis for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Columns Begin to Go Up at President Trump’s White House Ballroom</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html</guid>
+      
+      <description>The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions.</description>
+      <dc:creator>Adam Sella</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:20:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">White House East Wing and Ballroom (Washington, DC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">White House Building (Washington, DC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Building (Construction)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/BALLROOM-01-lbpq/BALLROOM-01-lbpq-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Andrew Leyden for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html</guid>
+      
+      <description>Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.</description>
+      <dc:creator>Shawn McCreesh</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:15:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indecency, Obscenity and Profanity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cheung, Steven (1982- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cheung-bljt/09dc-cheung-bljt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Al Drago for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html</guid>
+      
+      <description>Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.</description>
+      <dc:creator>Coral Davenport and Rebecca Davis O’Brien</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 01:46:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zandi, Matthew</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Equal Employment Opportunity Commission</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pregnancy and Childbirth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Workplace Hazards and Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-pregnant-workers-btlv/09dc-pregnant-workers-btlv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Alice Proujansky for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html</guid>
+      
+      <description>The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.</description>
+      <dc:creator>Catie Edmondson</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 00:23:21 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Johnson, Mike (1972- )</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-2-mzhw/09dc-cong-2-mzhw-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Trump Orders Review of Pardon Industry He Helped Create</title>
+      <link>https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html</guid>
+      
+      <description>The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.</description>
+      <dc:creator>Kenneth P. Vogel and Tyler Pager</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:08:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Amnesties, Commutations and Pardons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Lobbying and Lobbyists</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Political Action Committees</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Habba, Alina</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Herrera Velutini, Julio</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mann, Frank (1952- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zhao, Changpeng</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/dc-pardons-bvpq/dc-pardons-bvpq-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Fed Raises Rates as Officials Signal More Increases Ahead</title>
+      <link>https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html</guid>
+      
+      <description>The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.</description>
       <dc:creator>Colby Smith</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:03:53 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <pubDate>Thu, 10 Dec 2026 00:44:30 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Interest Rates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Economy</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Reserve System</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Warsh, Kevin M</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Alex Kent/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>These Documents Are Missing From the Epstein Files</title>
-      <link>https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html</guid>
-      
-      <description>A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.</description>
-      <dc:creator>Steve Eder, David Enrich, Andrew Chavez and Matthew Goldstein</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:03:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Epstein, Jeffrey E (1953- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Archives and Records</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Trafficking</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prostitution</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Abuse and Neglect</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <media:content height="1000" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png" width="1000"/>
+      <media:credit>Jacqueline Gu/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates</title>
+      <link>https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html</guid>
+      
+      <description>Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.</description>
+      <dc:creator>Gregory Schmidt</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 20:37:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Real Estate and Housing (Residential)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Interest Rates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mortgages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Economy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Reserve System</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Assn of Realtors</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Tony Cenicola/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.</title>
+      <link>https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html</guid>
+      
+      <description>It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.</description>
+      <dc:creator>Javier C. Hernández and Hisako Ueno</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 22:00:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Santa Claus</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holidays and Special Occasions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cakes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Calbee Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kentucky Fried Chicken</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kobe (Japan)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tokyo (Japan)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/10int-japan-christmas-ltfm/10int-japan-christmas-ltfm-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Kyodo, via Reuters</media:credit>
+      
+    </item>
+    <item>
+      <title>Nvidia Outlines New Risks to Its Business in Filing</title>
+      <link>https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html</guid>
+      
+      <description>The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.</description>
+      <dc:creator>Kalley Huang and Tripp Mickle</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:46:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Adultery</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Anthony Gerace; source photograph by Rick Friedman/Corbis, via Getty Images.</media:credit>
-    </item>
-    <item>
-      <title>The Big Questions About Jeffrey Epstein: What The Times Has Learned</title>
-      <link>https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html</guid>
-      
-      <description>Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.</description>
-      <dc:creator>The New York Times</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 11:28:47 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Epstein, Jeffrey E (1953- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Abuse and Neglect</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prostitution</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Trafficking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suicides and Suicide Attempts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maxwell, Ghislaine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Palm Beach (Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Manhattan (NYC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bear Stearns Cos</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wexner, Leslie H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Apollo Global Management</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Black, Leon D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">JPMorgan Chase &amp; Company</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Deutsche Bank AG</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Clinton, Bill</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Giuffre, Virginia Roberts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metropolitan Correctional Center (Manhattan, NY)</category>
-    </item>
-    <item>
-      <title>Best Theater of 2026</title>
-      <link>https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html</guid>
-      
-      <description>Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.</description>
-      <dc:creator>Helen Shaw</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:00:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater (Off Broadway)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater (Broadway)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Death of a Salesman (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Degenerates (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Kramer/Fauci (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">What We Did Before Our Moth Days (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Cats: The Jellicle Ball (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Othello (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">I Became We (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Downstate (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Much Ado About Nothing (Play)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Joe Turner's Come and Gone (Play)</category>
-      <media:content height="845" medium="image" url="https://static01.nyt.com/images/2026/12/13/arts/13cul-best-theater-promo/13cul-best-theater-promo-mediumSquareAt3X.jpg" width="845"/>
-      <media:credit>Sara Krulwich/The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say</title>
-      <link>https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html</guid>
-      
-      <description>The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.</description>
-      <dc:creator>Zane Irwin and Vivian Nereim</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 09:04:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Riyadh (Saudi Arabia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel War (2025- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mohammed bin Salman (1985- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Walid bin Talal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Persian Gulf</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>How AOC Decided to Run for Senate Instead of for President</title>
-      <link>https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html</guid>
-      
-      <description>The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.</description>
-      <dc:creator>Shane Goldmacher and Kellen Browning</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 02:04:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">live-detached</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Tierney L. Cross/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider</title>
-      <link>https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html</guid>
-      
-      <description>The former waitress who took down an establishment incumbent and prized her outsider status has found her place in Congress and appears to want to stay there.</description>
-      <dc:creator>Annie Karni</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:05:11 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, House of Representatives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Progressivism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Democrats</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ocasio-Cortez, Alexandria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jeffries, Hakeem</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pelosi, Nancy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Raskin, Jamie (1962- )</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09dc-memo-aoc-tzjg/09dc-memo-aoc-tzjg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?</title>
-      <link>https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html</guid>
-      
-      <description>Some of the Democratic Party’s most prominent female leaders have voiced skepticism about women’s electability.</description>
-      <dc:creator>Jess Bidgood and Lisa Lerer</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:04:11 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ocasio-Cortez, Alexandria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Clinton, Hillary Rodham</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Harris, Kamala D</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09pol-women-01-kbjp-copy/09pol-women-01-kbjp-mediumSquareAt3X.jpg" width="1800"/>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boards of Directors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Company Reports</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09biz-nvidia-10q-qczm/09biz-nvidia-10q-qczm-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Eric Lee for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options</title>
-      <link>https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html</guid>
+      <title>How Anthropic’s AI Discovery Ignited a Race to Protect the Internet</title>
+      <link>https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html</guid>
       
-      <description>The progressive movement has momentum but no obvious front-runner for the next presidential contest after the congresswoman’s decision to run for the Senate.</description>
-      <dc:creator>Kellen Browning and Shane Goldmacher</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:04:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ocasio-Cortez, Alexandria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Elections (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pocan, Mark</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khanna, Ro</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/08/multimedia/08pol-2028-progressives-01-wkmz/08pol-2028-progressives-01-wkmz-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Alex Kent/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss</title>
-      <link>https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</guid>
-      
-      <description>Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.</description>
-      <dc:creator>Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:55:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Board of Peace</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Palestinian Authority</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations Relief and Works Agency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza City (Gaza Strip)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food Aid</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations Children's Fund</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Food Program</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <description>Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.</description>
+      <dc:creator>Dustin Volz and Kate Conger</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 20:08:15 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Amazon.com Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Andreessen Horowitz</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Security Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Neuberger, Anne</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Khan Younis (Gaza Strip)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Extortion and Blackmail</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Saher Alghorra for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wyden, Ron</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Santiago Mejia/San Francisco Chronicle, via Associated Press</media:credit>
       
     </item>
     <item>
-      <title>Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu</title>
-      <link>https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html</guid>
+      <title>A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide</title>
+      <link>https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html</guid>
       
-      <description>Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.</description>
-      <dc:creator>David M. Halbfinger</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 11:22:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Yashar Party (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Shir Torem/Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>Trump Insists Putin Wants Peace. Europe Isn’t Buying It.</title>
-      <link>https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html</guid>
-      
-      <description>European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.</description>
-      <dc:creator>Michael D. Shear, Jim Tankersley and Jeanna Smialek</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 09:47:27 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Abu Dhabi (United Arab Emirates)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Tyler Hicks/The New York Times</media:credit>
+      <description>The death of Liang Jiecai has raised questions about what justice looks like.</description>
+      <dc:creator>Amy Qin</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 20:16:46 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chinese-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Francisco (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/08/multimedia/00nat-asianreaction-pchb/00nat-asianreaction-pchb-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Ryan Murphy/Getty Images</media:credit>
       
     </item>
     <item>
-      <title>How Russia’s Oil Outpost in India Is Sending Fuel Back Home</title>
-      <link>https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html</guid>
+      <title>Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack</title>
+      <link>https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html</guid>
       
-      <description>A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.</description>
-      <dc:creator>Alex Travelli and Hari Kumar</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 11:21:13 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Rosneft</category>
-      <media:content height="1708" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg" width="1708"/>
-      <media:credit>Shubhadeep Mukherjee for The New York Times</media:credit>
+      <description>Mayor Zohran Mamdani met with Asian American leaders after a Chinese immigrant was killed in an assault on the subway. He told them that his first response to the attack was inadequate.</description>
+      <dc:creator>Jeffery C. Mays and Emma G. Fitzsimmons</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 02:54:56 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zhuang, Wenyi Susan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09met-outreach-thqc/09met-outreach-thqc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Angelina Katsanis/Reuters</media:credit>
       
     </item>
     <item>
-      <title>Families of Trans Children and Teens Adrift Amid Shifting Landscape</title>
-      <link>https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html</guid>
+      <title>Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls</title>
+      <link>https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html</guid>
       
-      <description>Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.</description>
-      <dc:creator>Amy Harmon</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:00:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transgender</category>
+      <description>Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.</description>
+      <dc:creator>Sarah Hurtes and Manny Fernandez</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 02:05:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chavez, Cesar</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Child Abuse and Neglect</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Organized Labor</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Chavez, Cesar, Foundation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Farm Workers Foundation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Farm Workers of America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/10/29/multimedia/00nat-chavez-children-suit-tjgp/00nat-chavez-children-suit-tjgp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Neal Boenzi/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce</title>
+      <link>https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html</guid>
+      
+      <description>Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.</description>
+      <dc:creator>Jan Hoffman</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 16:55:01 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Marijuana</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Teenagers and Adolescence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hormones</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Academy of Pediatrics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Michigan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">University of Michigan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/02nat-trans-medicine-1-glbc/02nat-trans-medicine-1-glbc-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Madeleine Hordinski for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mental Health and Disorders</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Therapy and Rehabilitation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Psychiatry and Psychiatrists</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Boston Children's Hospital</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Substance Abuse and Mental Health Services Administration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">your-feed-healthcare</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bradley Hospital (East Providence, RI)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/02/multimedia/00dc-TeenCannabis-01-jtmk/00dc-TeenCannabis-01-jtmk-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Tony Luong for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>How an NYT Reporter Sought the Trust of Trans Teens and Their Parents</title>
-      <link>https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html</guid>
+      <title>Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery</title>
+      <link>https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html</guid>
       
-      <description>A look inside efforts by The Times to explore the experiences of parents and teens who felt abandoned and confused over shifting views of gender medicine.</description>
-      <dc:creator>Patrick Healy and Amy Harmon</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:03:47 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transgender</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gender</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Teenagers and Adolescence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parenting</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bullies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/00trans-coverage-insider-2-hzfk/00trans-coverage-insider-2-hzfk-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Madeleine Hordinski for The New York Times</media:credit>
+      <description>Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.</description>
+      <dc:creator>Ruth Graham</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 00:18:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Adultery</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Men and Boys</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Promise Keepers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Evangelical Movement</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09nat-promise-keepers-kmgt/09nat-promise-keepers-kmgt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>David Robert Elliott for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Ocasio-Cortez Isn’t Running for President. Good.</title>
-      <link>https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html</guid>
+      <title>The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.</title>
+      <link>https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html</guid>
       
-      <description>The future of progressivism in America was never about one person.</description>
-      <dc:creator>Lydia Polgreen</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:15:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Liberalism (US Politics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Progressivism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ocasio-Cortez, Alexandria</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/opinion/09polgreen-el/09polgreen-el-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Illustration by The New York Times; photograph by Saul Loeb/Agence France-Presse — Getty Images</media:credit>
+      <description>A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?</description>
+      <dc:creator>David Waldstein</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 17:50:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fires and Firefighters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dutch-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Funerals and Memorials</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Center for Brooklyn History</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Green-Wood Cemetery (Brooklyn, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Triangle Waist Co</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brooklyn (NYC)</category>
+      <media:content height="1008" medium="image" url="https://static01.nyt.com/images/2026/12/13/nyregion/13met-brooklyn-theater-tragedy-lwph/02met-brooklyn-theater-tragedy-lwph-mediumSquareAt3X.jpg" width="1009"/>
+      <media:credit>Center for Brooklyn History, Brooklyn Public Library.</media:credit>
+      
     </item>
     <item>
       <title>The Six Recent Memes That Help Explain Trump’s Psyche</title>
@@ -439,7 +425,7 @@
       
       <description>Trump and his aides post a steady stream of images that depict Trump as superheroes, royalty, movie characters, even Jesus Christ. It’s worth looking closely.</description>
       <dc:creator>Rhonda Garelick</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 10:24:22 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 21:01:42 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Trump Assassination Attempt (July 2024)</category>
@@ -447,6 +433,38 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Lingerie and Underwear</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/opinion/09Garelick-illo/09Garelick-illo-mediumSquareAt3X-v2.jpg" width="1800"/>
       <media:credit>Brandon Celi</media:credit>
+    </item>
+    <item>
+      <title>‘SON’: A Mother Searches for Her Son, One Graffiti Tag at a Time</title>
+      <link>https://www.nytimes.com/2026/10/21/opinion/graffiti-mother-son-relationship-sweden.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/10/21/opinion/graffiti-mother-son-relationship-sweden.html</guid>
+      
+      <description>On cement walls and through dusty windows, a mother reaches out to her child.</description>
+      <dc:creator>Leona Cauklija</dc:creator>
+      <pubDate>Wed, 21 Oct 2026 16:43:36 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Documentary Films and Programs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Stockholm (Sweden)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Graffiti</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parenting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homeless Persons</category>
+    </item>
+    <item>
+      <title>Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors</title>
+      <link>https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html</guid>
+      
+      <description>Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”</description>
+      <dc:creator>Johnny Diaz and David Ovalle</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 23:12:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Waymo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mobile Applications</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Driverless and Semiautonomous Vehicles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Car Services and Livery Cabs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Miami-Dade County (Fla)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brownsville Miami-Dade County</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/09/multimedia/09xp-waymo-ckqv/09xp-waymo-ckqv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Al Drago/Getty Images</media:credit>
+      
     </item>
   </channel>
 </rss>
