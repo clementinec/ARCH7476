@@ -6,13 +6,62 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 13:34:43 +0000</lastBuildDate>
-    <pubDate>Sun, 13 Dec 2026 13:14:50 +0000</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:31:33 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 06:00:04 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi</title>
+      <link>https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html</guid>
+      
+      <description>Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.</description>
+      <dc:creator>Keith Bradsher</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 03:06:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rare Earths</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Magnets and Magnetism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Korea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Supply Chain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Doug Mills/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Trump and China at Odds Over Nuclear Arms Control Ahead of G20</title>
+      <link>https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html</guid>
+      
+      <description>As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.</description>
+      <dc:creator>William J. Broad and David E. Sanger</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 00:44:36 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Control and Limitation and Disarmament</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nuclear Weapons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Plutonium</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Harvard University</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Atomic Energy Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Grossi, Rafael</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hecker, Siegfried S</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/10/science/00DC-G20-CHINA-NUKES/00DC-G20-CHINA-NUKES-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Mark Schiefelbein/Associated Press</media:credit>
+      
+    </item>
     <item>
       <title>The Big Questions About Jeffrey Epstein: What The Times Has Learned</title>
       <link>https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html</link>
@@ -45,158 +94,78 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metropolitan Correctional Center (Manhattan, NY)</category>
     </item>
     <item>
-      <title>Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course</title>
-      <link>https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html</guid>
+      <title>Philadelphia to Host 2028 Democratic National Convention</title>
+      <link>https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html</guid>
       
-      <description>The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.</description>
-      <dc:creator>Zach Montague</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 06:02:02 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Courts (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">National Parks, Monuments and Seashores</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Golf</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Interior Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Park Service</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reyes, Ana C</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liu, Jessie Kong</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Potomac Park (Washington, DC)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/12/multimedia/12dc-golf-bvkj/12dc-golf-bvkj-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Anna Rose Layden for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers</title>
-      <link>https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html</guid>
-      
-      <description>A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.</description>
-      <dc:creator>Madaleine Rubin</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 10:01:03 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Muslims and Islam</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mosques</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Threats and Threatening Messages</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Places of Worship</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Muslim Americans</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Milwaukee (Wis)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/12/multimedia/12nat-mosque-security-01-lpkw/12nat-mosque-security-01-lpkw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Jamie Kelter Davis for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting</title>
-      <link>https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html</guid>
-      
-      <description>In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.</description>
-      <dc:creator>Pooja Salhotra</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 03:05:41 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Muslims and Islam</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Islamic Center of San Diego Shooting (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Places of Worship</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mosques</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Guards</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Milwaukee (Wis)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/12/multimedia/12nat-armed-bystanders-topart-01-tbzg/12nat-armed-bystanders-topart-01-tbzg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Jamie Kelter Davis for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>14 Numbers That Tell the Story of the 2026 Midterm Elections</title>
-      <link>https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html</guid>
-      
-      <description>A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.</description>
-      <dc:creator>Tim Balk</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 10:00:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <description>The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.</description>
+      <dc:creator>Reid J. Epstein and Shane Goldmacher</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 02:28:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colorado</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Denver (Colo)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic National Committee</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13pol-midterms-by-the-numbers-topart-01-kjwp/13pol-midterms-by-the-numbers-topart-01-kjwp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>José A. Alvarado Jr. for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Democratic National Convention</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/00pol-dem-2028-convention-hfo-SWAP-jbtv/00pol-dem-2028-convention-hfo-SWAP-jbtv-mediumSquareAt3X-v3.jpg" width="1800"/>
+      <media:credit>Al Bello/Getty Images</media:credit>
       
     </item>
     <item>
-      <title>Midterms End With Republican Victories in Louisiana House Runoffs</title>
-      <link>https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html</guid>
+      <title>A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges</title>
+      <link>https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html</guid>
       
-      <description>Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.</description>
-      <dc:creator>Emily Davies</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 04:43:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Louisiana</category>
+      <description>Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.</description>
+      <dc:creator>Shawn Hubler and Jill Cowan</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 00:48:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Progressivism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mayors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">City Councils</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bass, Karen Ruth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Raman, Nithya</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13nat-raman-inauguration-qkhl/13nat-raman-inauguration-qkhl-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Daniel Cole/Reuters</media:credit>
+      
+    </item>
+    <item>
+      <title>Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress</title>
+      <link>https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html</guid>
+      
+      <description>Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.</description>
+      <dc:creator>Robert Jimison</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 22:02:29 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, House of Representatives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Johnson, Mike (1972- )</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13dc-johnson-lzth/13dc-johnson-lzth-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Alex Kent/The New York Times</media:credit>
+      
     </item>
     <item>
-      <title>‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations</title>
-      <link>https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html</guid>
+      <title>White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims</title>
+      <link>https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html</guid>
       
-      <description>Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.</description>
-      <dc:creator>Peter Baker</dc:creator>
-      <pubDate>Sat, 12 Dec 2026 17:59:34 +0000</pubDate>
+      <description>Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.</description>
+      <dc:creator>Tyler Pager and Anatoly Kurmanaev</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 22:14:02 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidents and Presidency (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bannon, Stephen K</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Beshear, Andrew G (1977- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Biden, Joseph R Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Booker, Cory A</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Buttigieg, Pete (1982- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Christie, Christopher J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Crow, Jason</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cruz, Ted</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">DeSantis, Ron</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Emanuel, Rahm</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gallego, Ruben (1979- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Harris, Kamala D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hawley, Josh D (1979- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kelly, Mark E (1964- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Moore, Wes (1978- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Newsom, Gavin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ossoff, Jon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pritzker, J B</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Shapiro, Josh (1973- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy, John F, Center for the Performing Arts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Grenell, Richard</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Habba, Alina</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mildon, Turhan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Scharf, William O</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/12/multimedia/12dc-transition-02-pvcm/12dc-transition-02-pvcm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Doug Mills/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home</title>
-      <link>https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html</guid>
-      
-      <description>The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.</description>
-      <dc:creator>Zachary Small and Charlotte Burns</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 10:00:27 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Art</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Museums</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Finances</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Collectors and Collections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Franchises</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Guggenheim Abu Dhabi (United Arab Emirates, Museum)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Guggenheim, Solomon R, Museum</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gehry, Frank</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Krens, Thomas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mariett Westermann</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/11cul-new-guggenheim-finances-04-tlvw/11cul-new-guggenheim-finances-04-tlvw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Anna Nielsen for The New York Times</media:credit>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13dc-habba-vkbh/13dc-habba-vkbh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Eric Lee/The New York Times</media:credit>
       
     </item>
     <item>
@@ -206,7 +175,7 @@
       
       <description>Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.</description>
       <dc:creator>Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 12:24:10 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:24:11 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Svalbard and Jan Mayen (Norway)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
@@ -220,13 +189,190 @@
       
     </item>
     <item>
-      <title>The World Resents America. There’s Still No Escaping Its Pull.</title>
+      <title>Me, Svalbard and the World’s Last Seeds</title>
+      <link>https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html</guid>
+      
+      <description>As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.</description>
+      <dc:creator>Jeffrey Gettleman</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 12:25:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Safes and Vaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sunlight</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Seeds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ice</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Svalbard Global Seed Vault</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arctic Regions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Svalbard and Jan Mayen (Norway)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13gettleman-times-insider-bqfl/13gettleman-times-insider-bqfl-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Emile Ducke for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87</title>
+      <link>https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html</guid>
+      
+      <description>He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”</description>
+      <dc:creator>Anita Gates</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 01:15:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Majors, Lee</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Six Million Dollar Man (TV Program)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/obituaries/13majors-lee/13majors-lee-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>ABC, via Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot</title>
+      <link>https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html</guid>
+      
+      <description>A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.</description>
+      <dc:creator>Derrick Bryson Taylor and Mike Peed</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 00:50:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Majors, Lee</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Six Million Dollar Man (TV Program)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sasquatch (Bigfoot)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/13/arts/13cul-majorsp-bigfoot-01/13cul-majorsp-bigfoot-01-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>ABC, via Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home</title>
+      <link>https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html</guid>
+      
+      <description>The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.</description>
+      <dc:creator>Zachary Small and Charlotte Burns</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 22:37:14 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Art</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Museums</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Finances</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Franchises</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Guggenheim Abu Dhabi (United Arab Emirates, Museum)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Guggenheim, Solomon R, Museum</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Westermann, Mariet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Krens, Thomas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Abu Dhabi (United Arab Emirates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United Arab Emirates</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/11cul-new-guggenheim-finances-04-tlvw/11cul-new-guggenheim-finances-04-tlvw-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Anna Nielsen for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up</title>
+      <link>https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html</guid>
+      
+      <description>Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.</description>
+      <dc:creator>Alisa Dogramadzieva and Andrew Higgins</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 22:39:32 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Explosions (Accidental)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Trade</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Andrej Isakovic/Agence France-Presse — Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>Serbian Factory Blasts Fit a Pattern of Mayhem</title>
+      <link>https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html</guid>
+      
+      <description>But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.</description>
+      <dc:creator>Andrew Higgins</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 20:46:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baric, Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Associated Press</media:credit>
+      
+    </item>
+    <item>
+      <title>Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn</title>
+      <link>https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html</guid>
+      
+      <description>A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.</description>
+      <dc:creator>Adam Goldman and Michael Schwirtz</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 00:01:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rutte, Mark</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Starmer, Keir</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Tyler Hicks/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.</title>
+      <link>https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</guid>
+      
+      <description>A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.</description>
+      <dc:creator>Tim Arango</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 10:00:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Forensic Science</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Genetics and Heredity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Truckee (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sierra Nevada Region (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Healdsburg (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13nat-mapmaker-mystery-cbjh/13nat-mapmaker-mystery-cbjh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Rachel Bujalski for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>The Big A.I. Safety Risk We’re Ignoring</title>
+      <link>https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html</guid>
+      
+      <description>If the U.S. loses to China, it won’t be because of overregulation. It will be because we failed to secure the labs.</description>
+      <dc:creator>Jake Sullivan</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 06:00:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Robberies and Thefts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corporate Social Responsibility</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberattacks and Hackers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/14/opinion/14sullivan/14sullivan-mediumSquareAt3X.png" width="1800"/>
+      <media:credit>Aaron Fernandez</media:credit>
+    </item>
+    <item>
+      <title>Why the Anglosphere Can’t Quit America</title>
       <link>https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html</guid>
       
       <description>The United States is still powerful enough to attract anxious imitators.</description>
       <dc:creator>Louise Perry</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 12:00:08 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 17:43:22 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Populism (Theory and Philosophy)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
@@ -240,54 +386,25 @@
       <media:credit>Tim Enthoven</media:credit>
     </item>
     <item>
-      <title>How to Understand Gen Z</title>
-      <link>https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html</guid>
+      <title>Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang</title>
+      <link>https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html</guid>
       
-      <description>The panic over Gen Z says as much about older generations as it does about us.</description>
-      <dc:creator>Lauren Dominguez Chan</dc:creator>
-      <pubDate>Sat, 12 Dec 2026 06:05:15 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Generation Z</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mental Health and Disorders</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Anxiety and Stress</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/11/opinion/11ChanThumbnail/11ChanThumbnail-mediumSquareAt3X-v3.jpg" width="1800"/>
-      <media:credit>Violet Dine</media:credit>
-    </item>
-    <item>
-      <title>Art in Unexpected Places</title>
-      <link>https://www.nytimes.com/2026/12/13/briefing/rosalia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/briefing/rosalia.html</guid>
-      
-      <description>For one afternoon, Rosalía made our newsroom her place of work.</description>
-      <dc:creator>Joe Coscarelli and Jon Caramanica</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 12:50:29 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rosalia (Singer)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pop and Rock Music</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Music</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times Company</category>
-      <media:content height="450" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/13themorning-nl-Rosalia/13themorning-nl-Rosalia-mediumSquareAt3X.gif" width="450"/>
-      <media:credit>The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</title>
-      <link>https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html</guid>
-      
-      <description>Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.</description>
-      <dc:creator>Motoko Rich</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 12:36:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cardinals (Roman Catholic Prelates)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Priests</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Rome (Italy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Hiroko Masuike/The New York Times</media:credit>
+      <description>The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.</description>
+      <dc:creator>Anna Kodé and Derrick Bryson Taylor</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 04:31:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rap and Hip-Hop</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chinese-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Blue Note Entertainment Group</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Banks, Azealia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/13/multimedia/13met-azealia-banks-wbpk/13met-azealia-banks-wbpk-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Xavier Galiana/Agence France-Presse — Getty Images</media:credit>
       
     </item>
   </channel>
