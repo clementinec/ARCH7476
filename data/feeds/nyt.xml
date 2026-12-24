@@ -6,13 +6,53 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 19:05:38 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 19:04:21 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:26:33 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 00:23:02 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed</title>
+      <link>https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html</guid>
+      
+      <description>To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.</description>
+      <dc:creator>Minho Kim, Katie Rogers, Olivia Diaz and Kevin Draper</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 00:10:13 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food Stamps</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Eze Amos for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.</title>
+      <link>https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html</guid>
+      
+      <description>With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.</description>
+      <dc:creator>Carl Hulse</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 15:09:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Courts (US)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23DC-CONFIRM-jqcf/23DC-CONFIRM-jqcf-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <media:credit>Kenny Holston/The New York Times</media:credit>
+      
+    </item>
     <item>
       <title>How the U.S. Blockade Has Crushed Iran’s Oil Exports</title>
       <link>https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html</link>
@@ -40,6 +80,22 @@
       
     </item>
     <item>
+      <title>Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’</title>
+      <link>https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html</guid>
+      
+      <description>In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.</description>
+      <dc:creator>Manohla Dargis</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 22:21:29 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eastwood, Clint</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Freeman, Morgan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hackman, Gene</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leone, Sergio</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Unforgiven (Movie)</category>
+    </item>
+    <item>
       <title>Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96</title>
       <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
@@ -61,13 +117,71 @@
       
     </item>
     <item>
+      <title>U.S. and China Extend Trade Truce to July</title>
+      <link>https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html</guid>
+      
+      <description>The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.</description>
+      <dc:creator>Ana Swanson</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 22:40:21 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of Commerce (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bessent, Scott</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Greer, Jamieson L</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>The Russo Brothers on ‘Avengers: Doomsday’</title>
+      <link>https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html</guid>
+      
+      <description>In a spoiler-filled discussion, they explain the reasoning behind key character deaths and what we can expect in the follow-up next year.</description>
+      <dc:creator>Emmanuel Morgan</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 10:01:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Avengers: Doomsday (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Marvel Studios</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Downey, Robert Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Russo, Anthony</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Russo, Joe</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/23cul-russos-avengers-ckml/23cul-russos-avengers-ckml-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Alex Welsh for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews</title>
+      <link>https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html</guid>
+      
+      <description>The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.</description>
+      <dc:creator>Brooks Barnes</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 17:48:15 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Avengers: Doomsday (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dune: Part Three (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Box Office Sales</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Marvel Entertainment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Walt Disney Company</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Legendary Entertainment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Warner Brothers</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Chris Pizzello/Invision, via Associated Press</media:credit>
+      
+    </item>
+    <item>
       <title>Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes</title>
       <link>https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html</guid>
       
       <description>Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.</description>
       <dc:creator>Humza Jilani, Ben Protess and Matthew Goldstein</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:26:34 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 21:07:45 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nahyan, Tahnoon bin Zayed al- (1971- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United Arab Emirates</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Virtual Currency</category>
@@ -84,200 +198,13 @@
       
     </item>
     <item>
-      <title>Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed</title>
-      <link>https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html</guid>
-      
-      <description>To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.</description>
-      <dc:creator>Katie Rogers, Olivia Diaz and Kevin Draper</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:44:19 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food Stamps</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal-State Relations (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23dc-farm-bill-photo-pgvh/23dc-farm-bill-photo-pgvh-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Eze Amos for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.</title>
-      <link>https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html</guid>
-      
-      <description>With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.</description>
-      <dc:creator>Carl Hulse</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 15:09:16 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Courts (US)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23DC-CONFIRM-jqcf/23DC-CONFIRM-jqcf-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>U.S. Firms Fear Renewed Restrictions on Rare Earths From China</title>
-      <link>https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html</guid>
-      
-      <description>Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.</description>
-      <dc:creator>Farah Stockman</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 19:00:42 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rare Earths</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Metals and Minerals</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Center for Strategic and International Studies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">MP Materials</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Micron Technology Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Boise (Idaho)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Maxim Shemetov/Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred</title>
-      <link>https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html</guid>
-      
-      <description>One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.</description>
-      <dc:creator>Tyler Pager and Anatoly Kurmanaev</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 16:24:24 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Venezuela Conflict (2025- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationalization of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Machado, Maria Corina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Power (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wright, Chris (1965- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Energy Department</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Todd Heisler/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Here’s How the United States Is Ruling Venezuela</title>
-      <link>https://www.nytimes.com/article/venezuela-government-us-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/article/venezuela-government-us-trump.html</guid>
-      
-      <description>Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.</description>
-      <dc:creator>The New York Times</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 13:52:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Venezuela Conflict (2025- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Venezuela Earthquakes (June 24, 2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Chevron Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Betancourt Lopez, Alejandro</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cabello, Diosdado</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Machado, Maria Corina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Doug Mills/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>How Safe Is the Subway? Here’s What the Data Shows.</title>
-      <link>https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html</guid>
-      
-      <description>Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.</description>
-      <dc:creator>Stefanos Chen and C.J. Robinson</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:58:24 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Crime and Criminals</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transit Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metropolitan Transportation Authority</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
-      <media:content height="1000" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/2026-12-15-subway-crime-index/2026-12-15-subway-crime-index-mediumSquareAt3X-v12.png" width="1000"/>
-      <media:credit>The New York Times</media:credit>
-    </item>
-    <item>
-      <title>The Subtle Choreography of the Vigilant Subway Rider</title>
-      <link>https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html</guid>
-      
-      <description>The fatal beating of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.</description>
-      <dc:creator>Christopher Maag and Davaughnia Wilson</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 11:57:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Liang Jiecai (Jacky)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22met-subway-mood-top-001-qkzw/22met-subway-mood-top-001-qkzw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Ahmed Gaber for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights</title>
-      <link>https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html</guid>
-      
-      <description>The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.</description>
-      <dc:creator>Carlotta Gall and Oleksandr Chubko</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 14:32:15 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Zaporizhzhia (Ukraine)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>Russia Attacks Ukraine Ahead of Christmas Truce</title>
-      <link>https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html</guid>
-      
-      <description>The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.</description>
-      <dc:creator>Andrew E. Kramer</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:59:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Gleb Garanich/Reuters</media:credit>
-      
-    </item>
-    <item>
       <title>Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week</title>
       <link>https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html</guid>
       
       <description>It will probably be a damp holiday for many, especially on the East Coast, forecasters said.</description>
       <dc:creator>Judson Jones</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 11:23:56 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:55:39 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Wind</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Cold and Cold Spells</category>
@@ -288,23 +215,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Southern States (US)</category>
       <media:content height="1367" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-zfcg/23wea-holidayweather-zfcg-mediumSquareAt3X.jpg" width="1367"/>
       <media:credit>David Ryder/Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Tornado Rips Through East Texas, Killing One and Causing Injuries</title>
-      <link>https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html</guid>
-      
-      <description>The storm damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.</description>
-      <dc:creator>Yan Zhuang and Jennifer Sinco Kelleher</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:07:55 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tornadoes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gulf Coast (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Texas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23xp-storms-03-kvtb/23xp-storms-03-kvtb-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>J. Sharp/EastTexasBanner.com via AP</media:credit>
       
     </item>
     <item>
@@ -352,6 +262,111 @@
       
     </item>
     <item>
+      <title>Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles</title>
+      <link>https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html</guid>
+      
+      <description>Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.</description>
+      <dc:creator>Theodore Schleifer and Emily Davies</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 21:56:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vice Presidents and Vice Presidency (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Turning Point USA</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Phoenix (Ariz)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/us/23pol-rubio-vance/23pol-rubio-vance-mediumSquareAt3X.png" width="1800"/>
+      <media:credit>Kenny Holston/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Trump’s Hunt for Immigrant Voter Fraud Slows After Election</title>
+      <link>https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html</guid>
+      
+      <description>The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.</description>
+      <dc:creator>Madeleine Ngo and Seamus Hughes</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 19:16:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2024</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Citizenship and Naturalization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Voter Fraud (Election Fraud)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Voting Rights, Registration and Requirements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23dc-noncitizen-voters-kpqb/23dc-noncitizen-voters-kpqb-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Demetrius Freeman for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Have We Reached the End of Normal?</title>
+      <link>https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html</guid>
+      
+      <description>It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.</description>
+      <dc:creator>Christopher Cox</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 10:01:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberattacks and Hackers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+    </item>
+    <item>
+      <title>What to Know About Cyberattacks Fueled by A.I. Tools Like Artex</title>
+      <link>https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html</guid>
+      
+      <description>A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.</description>
+      <dc:creator>Chris Cameron and Dustin Volz</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 15:26:46 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Network Outages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Korea</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/00dc-artex-top-wqfc/00dc-artex-top-wqfc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Christie Hemm Klok for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>‘Education Is Better Than Eating’</title>
+      <link>https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html</guid>
+      
+      <description>American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.</description>
+      <dc:creator>Nicholas Kristof</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 22:00:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Education (K-12)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Luminos Fund (Nonprofit)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Sudan</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/opinion/23kristof-education/23kristof-education-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <media:credit>Nicholas Kristof</media:credit>
+      
+    </item>
+    <item>
       <title>I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.</title>
       <link>https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html</guid>
@@ -373,46 +388,13 @@
       <media:credit>Javier Ja&amp;eacute;n</media:credit>
     </item>
     <item>
-      <title>These Two Haunted Republicans Are a Warning to Their Colleagues</title>
-      <link>https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html</guid>
-      
-      <description>For their fealty to Mr. Trump, they gained nothing.</description>
-      <dc:creator>The Editorial Board</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 14:55:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Tillis, Thomas R</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ernst, Joni</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/23/opinion/23regrets-editorial/23regrets-editorial-mediumSquareAt3X-v3.jpg" width="1800"/>
-      <media:credit>Illustration by The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Sales Report</title>
-      <link>https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html</guid>
-      
-      <description>We look at how much Americans are spending this holiday season.</description>
-      <dc:creator>Sam Sifton</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 11:38:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holidays and Special Occasions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23themorning-amazon-hjgl/23themorning-amazon-hjgl-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Karsten Moran for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Judge Temporarily Pauses Trump Administration Effort to Deport Thousands of Somali Refugees</title>
+      <title>Judge Pauses Trump Administration Effort to Deport Somali Refugees</title>
       <link>https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html</guid>
       
       <description>The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.</description>
       <dc:creator>Zach Montague</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 18:50:52 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:05:57 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
