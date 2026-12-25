@@ -6,8 +6,8 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 18:53:41 +0000</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 18:53:15 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:19:25 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 23:58:18 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -67,54 +67,49 @@
       
     </item>
     <item>
-      <title>Singapore to Bring Criminal Charges Against Megaspeed</title>
-      <link>https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html</guid>
+      <title>Trump Says He Plans to Sign AI Chip Exports Control Bill</title>
+      <link>https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html</guid>
       
-      <description>The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.</description>
-      <dc:creator>Sui-Lee Wee</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 16:45:13 +0000</pubDate>
+      <description>President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.</description>
+      <dc:creator>Minho Kim and Katie Rogers</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 23:34:00 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Singapore</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Tan, James (Tan Yong Pong)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Money Laundering</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Taryn Ng/Agence France-Presse — Getty Images</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24dc-chips-kmgv/24dc-chips-kmgv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Manuel Orbegozo for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>How Trump Found a U.N. Partner for His Deportation Campaign</title>
-      <link>https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</guid>
+      <title>Judge Orders ICE to Stop Hiding Detainees’ Locations</title>
+      <link>https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html</guid>
       
-      <description>Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.</description>
-      <dc:creator>Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:00:51 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Third-Country Deportation</category>
+      <description>Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.</description>
+      <dc:creator>Mattathias Schwartz</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 23:17:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration Detention</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Habeas Corpus</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asylum, Right of</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Organization for Migration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Physicians for Human Rights</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Civil Liberties Union</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Immigration and Customs Enforcement (US)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Central African Republic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cameroon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo, Democratic Republic of (Congo-Kinshasa)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Dave Sanders for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burroughs, Allison D</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Joun, Myong J</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24dc-detainee-locator-fpvq/24dc-detainee-locator-fpvq-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Brad J. Vest/The New York Times</media:credit>
       
     </item>
     <item>
@@ -147,13 +142,40 @@
       
     </item>
     <item>
+      <title>How Trump Found a U.N. Partner for His Deportation Campaign</title>
+      <link>https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</guid>
+      
+      <description>Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.</description>
+      <dc:creator>Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 23:06:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Third-Country Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asylum, Right of</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Organization for Migration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Physicians for Human Rights</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Central African Republic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cameroon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo, Democratic Republic of (Congo-Kinshasa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Claver-Carone, Mauricio J</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Dave Sanders for The New York Times</media:credit>
+      
+    </item>
+    <item>
       <title>Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week</title>
       <link>https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html</guid>
       
       <description>High winds briefly halted flights at airports in the New York City area on Thursday.</description>
-      <dc:creator>Judson Jones and Amy Graff</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 18:53:15 +0000</pubDate>
+      <dc:creator>Judson Jones, Amy Graff and Ryley Ober</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 22:29:44 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Wind</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Cold and Cold Spells</category>
@@ -173,7 +195,7 @@
       
       <description>Simultaneous king tides could cause coastal flooding.</description>
       <dc:creator>Amy Graff</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 17:37:11 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:57:24 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
@@ -185,21 +207,28 @@
       
     </item>
     <item>
-      <title>To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games</title>
-      <link>https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html</guid>
+      <title>Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up</title>
+      <link>https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html</guid>
       
-      <description>These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.</description>
-      <dc:creator>Dylan Freedman</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 14:02:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer and Video Games</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
-      <category domain="">A.I. Benchmarking</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chollet, Francois</category>
+      <description>A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.</description>
+      <dc:creator>Johnny Diaz and Remy Tumin</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 22:14:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wind</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bergen County (NJ)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Boston (Mass)</category>
+      <category domain="">christmas eve parades</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Coast (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Northeastern States (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Woodstock (NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Rhode Island</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Adam Gray/Getty Images</media:credit>
+      
     </item>
     <item>
       <title>A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test</title>
@@ -223,6 +252,22 @@
       
     </item>
     <item>
+      <title>OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding</title>
+      <link>https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html</guid>
+      
+      <description>An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.</description>
+      <dc:creator>Stuart A. Thompson and Grace Kay</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 19:09:46 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer and Video Games</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <media:content height="480" medium="image" url="https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png" width="480"/>
+      
+    </item>
+    <item>
       <title>Artists We Lost in 2026, in Their Words</title>
       <link>https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html</guid>
@@ -232,85 +277,22 @@
       <pubDate>Wed, 23 Dec 2026 10:01:30 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Culture (Arts)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23cul-artists-we-lost-2026-parton-mhzc/23cul-artists-we-lost-2026-parton-mhzc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23cul-artists-we-lost-2026-parton-mhzc/23cul-artists-we-lost-2026-parton-mhzc-mediumSquareAt3X-v2.jpg" width="1800"/>
       <media:credit>Jack Manning/The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Pentagon Seeks Bigger Role for Industry in Military Cyber Operations</title>
-      <link>https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html</guid>
+      <title>For Pilot Who Fled to Russia, a Life of Puzzling Turns</title>
+      <link>https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html</guid>
       
-      <description>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</description>
-      <dc:creator>Dustin Volz</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 15:31:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Caine, John Daniel (1968- )</category>
-      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24dc-cyber01-photo-jtvp/24dc-cyber01-photo-jtvp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Christmas Truce in Ukraine Mostly Holds, So Far</title>
-      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html</guid>
-      
-      <description>The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.</description>
-      <dc:creator>Andrew E. Kramer</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 18:10:23 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <description>Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.</description>
+      <dc:creator>Jacey Fortin</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 13:41:22 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fugitives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Hampshire</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Reuters</media:credit>
-    </item>
-    <item>
-      <title>In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding</title>
-      <link>https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html</guid>
-      
-      <description>Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.</description>
-      <dc:creator>Neil MacFarquhar</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 14:43:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Persian Gulf War</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iraq</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hussein, Saddam</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Criminal Court</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Iraqi Army</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State in Iraq and Syria (ISIS)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Air Force</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
-      
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Moscow (Russia)</category>
     </item>
     <item>
       <title>Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story</title>
@@ -336,6 +318,26 @@
       
     </item>
     <item>
+      <title>A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist</title>
+      <link>https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html</guid>
+      
+      <description>A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.</description>
+      <dc:creator>Julia Jacobs</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 18:45:56 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Libraries and Librarians</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Robberies and Thefts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Auctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Public Library</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Long Island (NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Manhattan (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Moby-Dick (Book)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/00cul-moby-dick-01-zhmc/00cul-moby-dick-01-zhmc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Michelle V. Agins/The New York Times</media:credit>
+      
+    </item>
+    <item>
       <title>Mario Lanza Institute and Museum Closes in Philadelphia</title>
       <link>https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html</guid>
@@ -343,69 +345,36 @@
       <description>A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.</description>
       <dc:creator>Dan Barry</dc:creator>
       <pubDate>Thu, 24 Dec 2026 10:03:25 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Collectors and Collections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lanza, Mario</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Opera</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Museums</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Metro-Goldwyn-Mayer Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lanza, Mario</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Philadelphia (Pa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mario Lanza Institute and Museum</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Music</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Memorabilia and Souvenirs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24lanza-01-cjlk/24lanza-01-cjlk-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Hannah Yoon for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi</title>
-      <link>https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html</guid>
+      <title>Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died</title>
+      <link>https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html</guid>
       
-      <description>Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.</description>
-      <dc:creator>Emily Cochrane, Richard Fausset, Luke Vrotsos and Evan Reynolds</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:00:58 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black People</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Colom, Scott</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jackson (Miss)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mississippi</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Rory Doyle for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>250 Years Ago, Washington Crossed the Delaware — With a Lot of Help</title>
-      <link>https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html</guid>
-      
-      <description>As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.</description>
-      <dc:creator>Jennifer Schuessler and Alexander Coggin</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:02:53 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Semiquincentennial (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Revolutionary War, American (1775-83)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">History (Academic Subject)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Washington, George (1732-99)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Delaware River</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24CUL-WASHINGTON-CROSSING-zbvc/24CUL-WASHINGTON-CROSSING-zbvc-mediumSquareAt3X.jpg" width="1800"/>
-    </item>
-    <item>
-      <title>My Investigation Into This Strange British Christmas Sandwich</title>
-      <link>https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html</guid>
-      
-      <description>While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.</description>
-      <dc:creator>Amelia Tait</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 06:48:29 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Supermarkets and Grocery Stores</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">MARKS &amp; SPENCER PLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tesco PLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wilson, Bee (1974- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/24tait-vqkm/24tait-vqkm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Varvara Uhlik for The New York Times</media:credit>
+      <description>He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.</description>
+      <dc:creator>Sam Roberts</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 23:58:18 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lee Stringer</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Grand Central Terminal (Manhattan, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homeless Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Writing and Writers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vonnegut, Kurt Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mamaroneck (NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
     </item>
     <item>
       <title>Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf</title>
@@ -414,7 +383,7 @@
       
       <description>What a columnist learned on a recent trip to the region.</description>
       <dc:creator>Thomas L. Friedman, Havovi Cooper and Mehron Abdi</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 11:00:12 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 20:09:50 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">your-feed-opinionvideo</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
@@ -451,40 +420,40 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
     </item>
     <item>
-      <title>Stormy Weather</title>
-      <link>https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html</guid>
+      <title>Clint Eastwood Was the Original Embattled White Man</title>
+      <link>https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html</guid>
       
-      <description>We look at the forecast for the holidays.</description>
-      <dc:creator>Sam Sifton</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 11:28:34 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holidays and Special Occasions</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24themorning-nl-snow-hbtf/24themorning-nl-snow-hbtf-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Stephen Maturen/Getty Images</media:credit>
-      
+      <description>Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.</description>
+      <dc:creator>Bruce Handy</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 23:39:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nineteen Hundred Seventies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Whites</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Men and Boys</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hippies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eastwood, Clint</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dirty Harry (Movie)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/opinion/24handy/24handy-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Photo illustration by The New York Times</media:credit>
     </item>
     <item>
-      <title>A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist</title>
-      <link>https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html</guid>
+      <title>Police Say Man Was Fatally Attacked on Subway in Late November</title>
+      <link>https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html</guid>
       
-      <description>A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.</description>
-      <dc:creator>Julia Jacobs</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 18:45:56 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Libraries and Librarians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Robberies and Thefts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Auctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Public Library</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Long Island (NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Manhattan (NYC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Moby-Dick (Book)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/00cul-moby-dick-01-zhmc/00cul-moby-dick-01-zhmc-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Michelle V. Agins/The New York Times</media:credit>
+      <description>Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.</description>
+      <dc:creator>Andrea Barnes</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 19:35:02 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subways</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24met-subway-homicide-kqgp/24met-subway-homicide-kqgp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Amir Hamja for The New York Times</media:credit>
       
     </item>
   </channel>
