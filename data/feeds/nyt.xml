@@ -6,8 +6,8 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 20:10:26 +0000</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 20:09:18 +0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:45:56 +0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 22:42:03 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -78,47 +78,25 @@
       
     </item>
     <item>
-      <title>Russia Hammers Kyiv After Christmas Cease-Fire Ends</title>
-      <link>https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</guid>
+      <title>Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government</title>
+      <link>https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html</guid>
       
-      <description>The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.</description>
-      <dc:creator>Andrew E. Kramer and Lars Dolder</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 17:51:00 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Mykola Tymchenko/Agence France-Presse — Getty Images</media:credit>
+      <description>Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.</description>
+      <dc:creator>Aaron Boxerman and Natan Odenheimer</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 22:42:03 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arabs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Ariel Schalit/Associated Press</media:credit>
       
-    </item>
-    <item>
-      <title>Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.</title>
-      <link>https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html</guid>
-      
-      <description>A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.</description>
-      <dc:creator>Claire Brown</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 10:00:19 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Water Pollution</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Water</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hazardous and Toxic Substances</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Waste Materials and Disposal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arsenic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Energy Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Environmental Integrity Project</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Earthjustice</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Indiana</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>AJ Mast for The New York Times</media:credit>
     </item>
     <item>
       <title>For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin</title>
@@ -158,24 +136,22 @@
       
     </item>
     <item>
-      <title>Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html</guid>
+      <title>Israel Targets Senior Hezbollah Leader in Lebanon</title>
+      <link>https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html</guid>
       
-      <description>Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.</description>
-      <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 18:51:35 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <description>The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.</description>
+      <dc:creator>Alan Yuhas and Abdi Latif Dahir</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 22:26:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arabs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Ronen Zvulun/Reuters</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Fadel Itani/Agence France-Presse — Getty Images</media:credit>
       
     </item>
     <item>
@@ -196,6 +172,29 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ithaca (NY)</category>
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26met-cornell-schuck-top-mtlj/26met-cornell-schuck-top-mtlj-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Heather Ainsworth for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation</title>
+      <link>https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html</guid>
+      
+      <description>A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.</description>
+      <dc:creator>Ernesto Londoño</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 20:06:22 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subpoenas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Citizenship and Naturalization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Attorneys</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Homeland Security Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Omar Mohamed, Nur</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Omar, Ilhan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Minnesota</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Joshua Lott/Getty Images</media:credit>
       
     </item>
     <item>
@@ -237,24 +236,20 @@
       <media:credit>Dylan Yarbrough for The New York Times</media:credit>
     </item>
     <item>
-      <title>Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers</title>
-      <link>https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html</guid>
+      <title>New Law Makes It Easier for New Yorkers to Buy Pepper Spray</title>
+      <link>https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html</guid>
       
-      <description>The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.</description>
-      <dc:creator>Jennifer Sinco Kelleher</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 10:01:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Volcanoes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">National Parks, Monuments and Seashores</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Geological Survey</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hawaii</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hawaii (The Big Island)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hawaii Volcanoes National Park</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kilauea Volcano (Hawaii)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1427" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26xp-volcano/26xp-volcano-mediumSquareAt3X.jpg" width="1426"/>
-      <media:credit>Justin Hirako</media:credit>
+      <description>Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.</description>
+      <dc:creator>Miles G. Cohen</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 21:54:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Self-Defense</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hochul, Kathleen C</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Ahmed Gaber for The New York Times</media:credit>
       
     </item>
   </channel>
