@@ -6,8 +6,8 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 00:13:59 +0000</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 22:59:39 +0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:15:05 +0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 04:12:17 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -56,7 +56,7 @@
       
       <description>After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.</description>
       <dc:creator>Julian E. Barnes and Dustin Volz</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 20:18:49 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 20:18:50 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
@@ -71,25 +71,25 @@
       
     </item>
     <item>
-      <title>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality</title>
-      <link>https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</guid>
+      <title>Russia Hammers Kyiv Minutes After Cease-Fire Ends</title>
+      <link>https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</guid>
       
-      <description>President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.</description>
-      <dc:creator>Katie Rogers</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 22:59:39 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
+      <description>The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.</description>
+      <dc:creator>Lars Dolder</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 02:52:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Daniel Yovkov/Agence France-Presse — Getty Images</media:credit>
       
     </item>
     <item>
@@ -145,6 +145,28 @@
       
     </item>
     <item>
+      <title>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality</title>
+      <link>https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</guid>
+      
+      <description>President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.</description>
+      <dc:creator>Katie Rogers</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 04:12:17 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      
+    </item>
+    <item>
       <title>High Housing Costs Are Giving Rise to Multigenerational Living</title>
       <link>https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html</guid>
@@ -162,6 +184,9 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Retirement</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Assn of Realtors</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Assn of Home Builders</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cost of Living and Affordability</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg" width="1800"/>
       
     </item>
@@ -211,6 +236,38 @@
       
     </item>
     <item>
+      <title>Every Gilded Age Gets the Aesthetic It Deserves</title>
+      <link>https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html</guid>
+      
+      <description>If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.</description>
+      <dc:creator>Amy Odell</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 16:00:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fashion and Apparel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">High Net Worth Individuals</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Culture (Arts)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Francisco (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Gilded Age (TV Program)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/opinion/25odell/25odell-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Brianna Miller</media:credit>
+    </item>
+    <item>
+      <title>‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.</title>
+      <link>https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html</guid>
+      
+      <description>The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?</description>
+      <dc:creator>Whitney Friedlander</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 17:30:13 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Harry Potter (Fictional Character)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transgender</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rowling, J K</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Dave Bowers</media:credit>
+    </item>
+    <item>
       <title>Photos: Christmas Celebrations Around the World</title>
       <link>https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</guid>
@@ -238,116 +295,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Vladislav Nekrasov/Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court</title>
-      <link>https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html</guid>
-      
-      <description>McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.</description>
-      <dc:creator>Vjosa Isai</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 10:01:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mccain Foods Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">French Fries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Brunswick (Canada)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Toronto (Ontario)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Family Business</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Maple Leaf Foods Incorporated</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McCain, Eleanor (Singer)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frozen Foods</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Keith Beaty/Toronto Star — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Sifting Through Other People’s Stuff, He’s Getting a Degree in Real Life</title>
-      <link>https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html</guid>
-      
-      <description>In high school, Michael Haskell made $7,000 a month flipping the contents of storage units. He is now in college in Atlanta, where he keeps uncovering cryptic personal stories.</description>
-      <dc:creator>Alex Vadukul</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 13:15:19 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">CubeSmart</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Emory University</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">U-Haul International</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Atlanta (Ga)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Michael Haskell</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25st-storage-teen-update-01-blfq/25st-storage-teen-update-01-blfq-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Vincent Alban/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>A New Jersey Teen Finds Treasure, and More, in Abandoned Storage Units</title>
-      <link>https://www.nytimes.com/2026/03/31/style/new-jersey-teen-storage-units.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/03/31/style/new-jersey-teen-storage-units.html</guid>
-      
-      <description>Michael Haskell, 17, set out to make some money from his locker dives. He ended up learning about life.</description>
-      <dc:creator>Alex Vadukul and Vincent Alban</dc:creator>
-      <pubDate>Tue, 31 Mar 2026 20:19:37 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Storage</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Art</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Antiques</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Collectors and Collections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Crispo, Andrew</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bergen County (NJ)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">audio-neutral-informative</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">audio-positive-escape</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/04/02/multimedia/ST-STORAGE-TEEN-stills-01-gjfl/ST-STORAGE-TEEN-stills-01-gjfl-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Vincent Alban/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Socialism Is Bad. Young Americans Need to Be Told Why.</title>
-      <link>https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html</guid>
-      
-      <description>The generational shift in Americans’ attitudes about capitalism is real.</description>
-      <dc:creator>Dennis Chong and Morris Levy</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 22:26:36 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Capitalism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Income Inequality</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Generation Z</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Socialism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Millennial Generation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Age, Chronological</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/25chong-lpbf/25chong-lpbf-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Graham Dickie for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’</title>
-      <link>https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html</guid>
-      
-      <description>During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.</description>
-      <dc:creator>Elisabetta Povoledo</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:50:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Andreas Solaro/Agence France-Presse — Getty Images</media:credit>
       
     </item>
   </channel>
