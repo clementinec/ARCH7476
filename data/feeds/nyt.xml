@@ -6,13 +6,92 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 18:51:02 +0000</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 18:28:27 +0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:13:59 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 22:59:39 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips</title>
+      <link>https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html</guid>
+      
+      <description>To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.</description>
+      <dc:creator>Chris Buckley</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 05:01:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bureau of Industry and Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Central Military Commission (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Commerce Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Foxconn Technology</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of State Security of the People's Republic of China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Super Micro Computer Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Taiwan Semiconductor Manufacturing Company Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hsinchu (Taiwan)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taipei (Taiwan)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hsinchu Science Park (Taiwan)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <media:credit>Lam Yik Fei for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>U.S. Chip Crackdown Could Buy Time in the A.I. Race With China</title>
+      <link>https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html</guid>
+      
+      <description>After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.</description>
+      <dc:creator>Julian E. Barnes and Dustin Volz</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 20:18:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Go Nakamura/Reuters</media:credit>
+      
+    </item>
+    <item>
+      <title>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality</title>
+      <link>https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</guid>
+      
+      <description>President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.</description>
+      <dc:creator>Katie Rogers</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 22:59:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      
+    </item>
     <item>
       <title>Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe</title>
       <link>https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html</link>
@@ -61,108 +140,8 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Moscow (Russia)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <media:content height="1667" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg" width="1667"/>
-      <media:credit>Jorma Karkkainen/Lehtikuva, Via Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.</title>
-      <link>https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html</guid>
-      
-      <description>Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.</description>
-      <dc:creator>James Paton</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 10:00:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">BASF SE</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">E.ON AG</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">ThyssenKrupp AG</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">RWE AG</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Felix Schmitt for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality</title>
-      <link>https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html</guid>
-      
-      <description>President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.</description>
-      <dc:creator>Katie Rogers</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 18:05:03 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips</title>
-      <link>https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html</guid>
-      
-      <description>To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.</description>
-      <dc:creator>Chris Buckley</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 05:01:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bureau of Industry and Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Central Military Commission (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Commerce Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Foxconn Technology</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of State Security of the People's Republic of China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Super Micro Computer Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Taiwan Semiconductor Manufacturing Company Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hsinchu (Taiwan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taipei (Taiwan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hsinchu Science Park (Taiwan)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Lam Yik Fei for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>U.S. Chip Crackdown Could Buy Time in the A.I. Race With China</title>
-      <link>https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html</guid>
-      
-      <description>After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.</description>
-      <dc:creator>Julian E. Barnes and Dustin Volz</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:49:03 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Go Nakamura/Reuters</media:credit>
+      <media:content height="1364" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg" width="1363"/>
+      <media:credit>Jorma Karkkainen/Lehtikuva, via Reuters</media:credit>
       
     </item>
     <item>
@@ -172,7 +151,7 @@
       
       <description>Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.</description>
       <dc:creator>Gregory Schmidt and Ryan David Brown</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:24:11 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 21:05:57 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Personal Finances</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Real Estate and Housing (Residential)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Mortgages</category>
@@ -184,125 +163,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Assn of Realtors</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Assn of Home Builders</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg" width="1800"/>
-      
-    </item>
-    <item>
-      <title>From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026</title>
-      <link>https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html</guid>
-      
-      <description>Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.</description>
-      <dc:creator>Christine Zhang</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 12:36:42 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Initial Public Offerings</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cost of Living and Affordability</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alphabet Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Amazon.com Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meta Platforms Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Oracle Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wages and Salaries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor's 500-Stock Index</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/22/business/22db-dealbook-charts-2026/22db-dealbook-charts-2026-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Christian Gralingen</media:credit>
-    </item>
-    <item>
-      <title>Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’</title>
-      <link>https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html</guid>
-      
-      <description>During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.</description>
-      <dc:creator>Elisabetta Povoledo</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:50:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Andreas Solaro/Agence France-Presse — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>King Charles Warns of A.I. Dangers in Christmas Address</title>
-      <link>https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html</guid>
-      
-      <description>The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”</description>
-      <dc:creator>Michael D. Shear</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 17:33:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Charles III, King of the United Kingdom</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Royal Families</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Pool photo by Aaron Chown</media:credit>
-      
-    </item>
-    <item>
-      <title>Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court</title>
-      <link>https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html</guid>
-      
-      <description>McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.</description>
-      <dc:creator>Vjosa Isai</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 10:01:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mccain Foods Ltd</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">French Fries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Brunswick (Canada)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Toronto (Ontario)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Family Business</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Maple Leaf Foods Incorporated</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McCain, Eleanor (Singer)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frozen Foods</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Keith Beaty/Toronto Star — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America</title>
-      <link>https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html</guid>
-      
-      <description>Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.</description>
-      <dc:creator>Lisa Friedman</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 10:00:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Qatar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Natural Gas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">QatarEnergy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ships and Shipping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Woodside Energy Group Ltd</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Brandon Bell/Getty Images</media:credit>
       
     </item>
     <item>
@@ -328,51 +188,78 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">World Liberty Financial</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Abu Dhabi (United Arab Emirates)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United Arab Emirates</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg" width="1800"/>
       <media:credit>Doug Mills/The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Clint Eastwood’s Parallel Career as a Real Estate Developer</title>
-      <link>https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html</guid>
+      <title>Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America</title>
+      <link>https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html</guid>
       
-      <description>Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.</description>
-      <dc:creator>Rukmini Callimachi</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:44:11 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conservation of Resources</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Real Estate (Commercial)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eastwood, Clint</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Carmel (Calif)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Monterey (Calif)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25re-eastwood-realestate-wzbl/25re-eastwood-realestate-wzbl-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Shutterstock</media:credit>
+      <description>Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.</description>
+      <dc:creator>Lisa Friedman</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 22:56:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Qatar</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Natural Gas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">QatarEnergy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ships and Shipping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Woodside Energy Group Ltd</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Brandon Bell/Getty Images</media:credit>
       
     </item>
     <item>
-      <title>Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer</title>
-      <link>https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html</guid>
+      <title>Photos: Christmas Celebrations Around the World</title>
+      <link>https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</guid>
       
-      <description>Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.</description>
-      <dc:creator>Melena Ryzik, Brooks Barnes, A.O. Scott, Guy Trebay and Alissa Wilkinson</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 12:56:24 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Academy Awards (Oscars)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">DiCaprio, Leonardo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eastwood, Clint</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Cry Macho (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Richard Jewell (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Million Dollar Baby (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dirty Harry (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">A Fistful of Dollars (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Grazer, Brian</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hoover, J Edgar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leone, Sergio</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Siegel, Don</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/EASTWOOD-ROUNDTABLE-01-wvkc/EASTWOOD-ROUNDTABLE-01-wvkc-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Screen Archives/Getty Images</media:credit>
+      <description>The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.</description>
+      <dc:creator>Keith Bedford</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 22:14:02 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Alexandria (Va)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bucharest (Romania)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colorado</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Virginia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Valparaiso (Chile)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Thailand</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Romania</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Potomac River</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Vladislav Nekrasov/Reuters</media:credit>
+      
+    </item>
+    <item>
+      <title>Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court</title>
+      <link>https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html</guid>
+      
+      <description>McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.</description>
+      <dc:creator>Vjosa Isai</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 10:01:22 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mccain Foods Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">French Fries</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New Brunswick (Canada)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Toronto (Ontario)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Family Business</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Maple Leaf Foods Incorporated</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">McCain, Eleanor (Singer)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frozen Foods</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Keith Beaty/Toronto Star — Getty Images</media:credit>
       
     </item>
     <item>
@@ -414,85 +301,53 @@
       
     </item>
     <item>
-      <title>Trump Is Helping Exactly One Type of Struggling American</title>
-      <link>https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html</guid>
+      <title>Socialism Is Bad. Young Americans Need to Be Told Why.</title>
+      <link>https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html</guid>
       
-      <description>The farm safety net has become a bottomless cookie jar.</description>
-      <dc:creator>Michael Grunwald</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 14:32:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Farm Bill (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">One Big Beautiful Bill Act (2025)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Aid (US)</category>
+      <description>The generational shift in Americans’ attitudes about capitalism is real.</description>
+      <dc:creator>Dennis Chong and Morris Levy</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 22:26:36 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Capitalism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Income Inequality</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Generation Z</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Socialism (Theory and Philosophy)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Millennial Generation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Age, Chronological</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Crop Controls and Subsidies</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/opinion/25grunwald-George/25grunwald-George-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>George Steinmetz</media:credit>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/25chong-lpbf/25chong-lpbf-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Graham Dickie for The New York Times</media:credit>
     </item>
     <item>
-      <title>‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.</title>
-      <link>https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html</guid>
+      <title>Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’</title>
+      <link>https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html</guid>
       
-      <description>The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?</description>
-      <dc:creator>Whitney Friedlander</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 17:30:13 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Harry Potter (Fictional Character)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transgender</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rowling, J K</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Dave Bowers</media:credit>
-    </item>
-    <item>
-      <title>Christmas Wishes</title>
-      <link>https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html</guid>
-      
-      <description>A message for the holiday.</description>
-      <dc:creator>Sam Sifton</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 11:34:48 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <description>During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.</description>
+      <dc:creator>Elisabetta Povoledo</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 15:50:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holidays and Special Occasions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Newspapers</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25themorning-nl-xmas-top/25themorning-nl-xmas-top-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Los Angeles Examiner/USC Libraries/Corbis, via Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Photos: Christmas Celebrations Around the World</title>
-      <link>https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</guid>
-      
-      <description>The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.</description>
-      <dc:creator>Keith Bedford</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 15:09:59 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Alexandria (Va)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bucharest (Romania)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colorado</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Virginia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Valparaiso (Chile)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Thailand</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Romania</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Potomac River</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Hussein Malla/Associated Press</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Andreas Solaro/Agence France-Presse — Getty Images</media:credit>
       
     </item>
   </channel>
