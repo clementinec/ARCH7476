@@ -6,13 +6,34 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 23:45:56 +0000</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 22:42:03 +0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:00:57 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 05:01:22 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>Will Serbia’s New Government Take On Russia?</title>
+      <link>https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</guid>
+      
+      <description>A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.</description>
+      <dc:creator>Andrew Higgins</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 05:01:22 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vucic, Aleksandar</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baric (Serbia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Marko Djurica/Reuters</media:credit>
+      
+    </item>
     <item>
       <title>G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push</title>
       <link>https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html</link>
@@ -31,50 +52,22 @@
       
     </item>
     <item>
-      <title>Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid</title>
-      <link>https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html</guid>
+      <title>Rubio Finds in History a Blueprint for a New U.S. Imperialism</title>
+      <link>https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html</guid>
       
-      <description>Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.</description>
-      <dc:creator>Michael Gold</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 15:00:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bacon, Don (1963- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jeffries, Hakeem</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Johnson, Mike (1972- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Luna, Anna Paulina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Massie, Thomas H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Alex Kent/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow</title>
-      <link>https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</guid>
-      
-      <description>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</description>
-      <dc:creator>Steven Lee Myers and Nanna Heitmann</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 14:20:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Siberia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ulan-Ude (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Buryatia (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Zaigrayevo (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mediazona (Web Site)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meduza (Medusa Project SIA)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <description>Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.</description>
+      <dc:creator>Edward Wong</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 20:18:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philosophy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Greek Civilization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Athens (Greece)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Pool photo by Mark Schiefelbein</media:credit>
       
     </item>
     <item>
@@ -82,9 +75,9 @@
       <link>https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html</guid>
       
-      <description>Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.</description>
+      <description>Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.</description>
       <dc:creator>Aaron Boxerman and Natan Odenheimer</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 22:42:03 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 00:02:46 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
@@ -96,62 +89,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Ariel Schalit/Associated Press</media:credit>
-      
-    </item>
-    <item>
-      <title>For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin</title>
-      <link>https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html</guid>
-      
-      <description>Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.</description>
-      <dc:creator>Joshua Leifer</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 10:00:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Jews and Judaism</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/10/magazine/10mag-israeli-4/10mag-israeli-4-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Amit Elkayam for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</guid>
-      
-      <description>Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.</description>
-      <dc:creator>Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 15:33:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Holy Family Church (Gaza City, Gaza)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza City (Gaza Strip)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Omar Al-Qattaa/Agence France-Presse — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Israel Targets Senior Hezbollah Leader in Lebanon</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html</guid>
-      
-      <description>The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.</description>
-      <dc:creator>Alan Yuhas and Abdi Latif Dahir</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 22:26:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Fadel Itani/Agence France-Presse — Getty Images</media:credit>
       
     </item>
     <item>
@@ -215,34 +152,27 @@
       <media:credit>Tom Jamieson for The New York Times</media:credit>
     </item>
     <item>
-      <title>Fixing American Education, One Child at a Time</title>
-      <link>https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html</guid>
+      <title>Neighborhood Restaurants Are Being Starved</title>
+      <link>https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html</guid>
       
-      <description>If you want to help struggling kids bewildered by math, here’s your chance.</description>
-      <dc:creator>Nicholas Kristof</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 12:00:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tutors and Tutoring</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philanthropy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Education (K-12)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mathematics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Liberalism (US Politics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conservatism (US Politics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <media:content height="1334" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26kristof-zgmt/26kristof-zgmt-mediumSquareAt3X-v2.jpg" width="1334"/>
-      <media:credit>Dylan Yarbrough for The New York Times</media:credit>
+      <description>Indie restaurants are being hurt by industry consolidation among their suppliers.</description>
+      <dc:creator>Nelson A. Harvey</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 12:00:09 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mergers, Acquisitions and Divestitures</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25harvey-sidewalk-still-bgmt/25harvey-sidewalk-still-bgmt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>David Williams for The New York Times</media:credit>
     </item>
     <item>
-      <title>New Law Makes It Easier for New Yorkers to Buy Pepper Spray</title>
+      <title>Pepper Spray Is Now Easier to Buy in New York</title>
       <link>https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html</guid>
       
       <description>Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.</description>
       <dc:creator>Miles G. Cohen</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 21:54:41 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 02:12:18 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Self-Defense</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
