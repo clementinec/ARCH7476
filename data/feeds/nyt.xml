@@ -6,8 +6,8 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 20:45:17 +0000</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 18:49:44 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:56:50 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 06:48:35 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -34,141 +34,66 @@
       
     </item>
     <item>
-      <title>The Obscure Federal Program That May Shape the Future of U.S. Science</title>
-      <link>https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html</guid>
+      <title>Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks</title>
+      <link>https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html</guid>
       
-      <description>X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.</description>
-      <dc:creator>Eric Boodman and Adam Sella</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 13:25:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Aid (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
+      <description>The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.</description>
+      <dc:creator>David E. Sanger</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 03:34:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bessent, Scott</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27dc-iran-letter-zlgv/27dc-iran-letter-zlgv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Singapore Charges Megaspeed in Nvidia Chip Diversion Case</title>
+      <link>https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html</guid>
+      
+      <description>The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.</description>
+      <dc:creator>Sui-Lee Wee</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 06:10:17 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Singapore</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Money Laundering</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1619" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg" width="1619"/>
+      <media:credit>Danial Hakim/Associated Press</media:credit>
+      
+    </item>
+    <item>
+      <title>Trump Says He Will Not Sign A.I. Chip Bill</title>
+      <link>https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html</guid>
+      
+      <description>The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.</description>
+      <dc:creator>Maggie Haberman, Ana Swanson and Michael Gold</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 00:49:46 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Government Contracts and Procurement</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Science and Technology</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Layoffs and Job Reductions</category>
-      <category domain="">X-Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Science Foundation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Sophie Park for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>10 Ways Science Is Under Siege</title>
-      <link>https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html</guid>
-      
-      <description>President Trump has shaken the American research engine to its core.</description>
-      <dc:creator>Peter Wallsten</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 03:13:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Science and Technology</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Colleges and Universities</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Graduate Schools and Students</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Innovation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Grants (Corporate and Foundation)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Aid (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, Robert F Jr</category>
-      <media:content height="733" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif" width="733"/>
-      <media:credit>Salwan Georges for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Netanyahu-Led Unrest Poses Early Test for Israel’s New Government</title>
-      <link>https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</guid>
-      
-      <description>Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.</description>
-      <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 15:36:36 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Alexi J. Rosenfeld/Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>How Ukraine Is Fighting Russia Around the World</title>
-      <link>https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html</guid>
-      
-      <description>Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.</description>
-      <dc:creator>Carlotta Gall, Oleksandr Chubko and Hussam Hammoud</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Budanov, Kyrylo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mercenaries and Private Military Contractors</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Wagner Group</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Syria</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Planet Labs Pbc, via Agence France-Presse — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone</title>
-      <link>https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html</guid>
-      
-      <description>An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.</description>
-      <dc:creator>Kim Barker</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 18:07:13 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Fire Point LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-ballistic-01-hqtk/27int-ukraine-ballistic-01-hqtk-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Efrem Lukatsky/Associated Press</media:credit>
-      
-    </item>
-    <item>
-      <title>Will Serbia’s New Government Take On Russia?</title>
-      <link>https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</guid>
-      
-      <description>A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.</description>
-      <dc:creator>Andrew Higgins</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 16:54:42 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baric (Serbia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vucic, Aleksandar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Popovic, Nenad (1966- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Saicic, Radomir</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27vid-serbia-election-kfcq/27vid-serbia-election-kfcq-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Andrej Isakovic/Agence France-Presse — Getty Images</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Eric Lee for The New York Times</media:credit>
     </item>
     <item>
       <title>Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?</title>
@@ -190,40 +115,168 @@
       
     </item>
     <item>
-      <title>‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.</title>
-      <link>https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html</guid>
+      <title>Lawmakers Warn Trump Against Military Action in Cuba</title>
+      <link>https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html</guid>
       
-      <description>In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.</description>
-      <dc:creator>Nicholas Bogel-Burroughs</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 16:09:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Guthrie, Nancy (1942- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Kidnapping and Hostages</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tucson (Ariz)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Grief (Emotion)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Guthrie, Savannah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Conspiracy Theories</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rumors and Misinformation</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/00nat-guthrie-01-zbkt/00nat-guthrie-01-zbkt-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Anna Watts for The New York Times</media:credit>
+      <description>As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.</description>
+      <dc:creator>Robert Jimison</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 01:13:15 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Emergency Powers (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bacon, Don (1963- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cassidy, Bill (1957- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Coons, Christopher A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gimenez, Carlos A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jeffries, Hakeem</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schmitt, Eric (1975- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reed, Jack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Paul, Rand</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27dc-cong-cuba-qlwc/27dc-cong-cuba-qlwc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>The Best Styles Photos of 2026</title>
+      <link>https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html</guid>
+      
+      <description>A collection of unforgettable images of 2026.</description>
+      <dc:creator>Tanner Curtis and Christy Harmon</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 10:00:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Photography</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Celebrities</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
+      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/12/27/fashion/27STYLES-YIP-promo-horiz/27STYLES-YIP-promo-horiz-mediumSquareAt3X.jpg" width="1080"/>
+      <media:credit>Kelsey McClellan for The New York Times; Simbarashe Cha/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>In Yemen, an Ancient Port City Girds for War</title>
+      <link>https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html</guid>
+      
+      <description>Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.</description>
+      <dc:creator>Abdi Latif Dahir and David Guttenfelder</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 13:35:15 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Aden (Yemen)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bab al-Mandab Strait</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Red Sea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/00int-aden-dispatch-promo-vzwq/00int-aden-dispatch-promo-vzwq-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>David Guttenfelder/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Writers Facing a Shrinking TV Industry Find a New Home: Advertising</title>
+      <link>https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html</guid>
+      
+      <description>As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.</description>
+      <dc:creator>Nicole Sperling</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 10:00:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Writing and Writers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Advertising and Marketing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Writers Room</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">SharkNinja Operating LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenberg, Lee (1977- )</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Maggie Shannon for The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Have We Been Thinking About Dementia Care All Wrong?</title>
-      <link>https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html</guid>
+      <title>Netanyahu-Led Unrest Poses Early Test for Israel’s New Government</title>
+      <link>https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</guid>
       
-      <description>The world’s first “dementia village” helps residents embrace the “dignity of risk.”</description>
-      <dc:creator>Francesca Mari</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 10:00:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elder Care</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dementia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nursing Homes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Retirement Communities and Assisted Living</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Amsterdam (Netherlands)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/24/magazine/24mag-alzheimers-06/24mag-alzheimers-06-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Joakim Eskildsen for The New York Times</media:credit>
+      <description>Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.</description>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 01:58:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Alexi J. Rosenfeld/Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds</title>
+      <link>https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html</guid>
+      
+      <description>Mountain regions of New York, Vermont and New Hampshire could get as much as a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.</description>
+      <dc:creator>Johnny Diaz</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 04:56:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coastal Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wind</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Boston (Mass)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Appalachian Region</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Maine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Connecticut</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Power Failures and Blackouts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disasters and Emergencies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Northeastern States (US)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27xp-northeaster-storm-bcwp/27xp-northeaster-storm-bcwp-mediumSquareAt3X-v2.jpg" width="1800"/>
+      <media:credit>Adam Gray/Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>Days of Rain and Snow Predicted for California</title>
+      <link>https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html</guid>
+      
+      <description>The additional precipitation this week follows back-to-back storms.</description>
+      <dc:creator>Amy Graff</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 10:01:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Francisco (Calif)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Mario Tama/Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says</title>
+      <link>https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html</guid>
+      
+      <description>Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.</description>
+      <dc:creator>Saif Hasnat, Jeremy W. Peters and Hari Kumar</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 06:39:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bangladesh</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wazed, Hasina</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bangladesh Awami League</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Adnan Abidi/Reuters</media:credit>
       
     </item>
     <item>
@@ -233,7 +286,7 @@
       
       <description>Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.</description>
       <dc:creator>Nikhita Prasad</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 12:00:05 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 12:00:06 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Eating Disorders</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Anorexia Nervosa</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Anxiety and Stress</category>
@@ -245,38 +298,41 @@
       <media:credit>Laura Scott</media:credit>
     </item>
     <item>
-      <title>When Reading the New Testament Is an Act of Rebellion</title>
-      <link>https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html</guid>
+      <title>Michelle Cottle’s Winners and Losers of 2026</title>
+      <link>https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html</guid>
       
-      <description>When reading the New Testament is an act of rebellion.</description>
-      <dc:creator>Peter Wehner</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 18:15:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Religion and Belief</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Religion-State Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bible</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ministers (Protestant)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dating and Relationships</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">First Presbyterian Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Buechner, Frederick</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jesus Christ</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/27/opinion/27wehner/27wehner-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Mark Power/Magnum Photos</media:credit>
+      <description>Superlatives in a year full of drama. Sorry if your fave isn’t on here.</description>
+      <dc:creator>Michelle Cottle</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 06:48:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/28/opinion/28cottle/28cottle-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Illustration by Jordan Awan/The New York Times</media:credit>
     </item>
     <item>
-      <title>An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader</title>
-      <link>https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html</guid>
+      <title>6 Injured in Suspected Targeted Attack at California Sikh Temple</title>
+      <link>https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html</guid>
       
-      <description>The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.</description>
-      <dc:creator>Tiffany May</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 11:28:51 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arapahoe County (Colo)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Denver (Colo)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Forensic Science</category>
+      <description>The authorities detained one person but have not established a connection to the shooting, which happened in Northern California. The severity of the victims’ injuries was not immediately clear.</description>
+      <dc:creator>Dan Watson</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 06:02:01 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sikhs and Sikhism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Temples (Religious)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Joaquin County (Calif)</category>
+      <media:content height="1654" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28xp-sikh-temple/28xp-sikh-temple-mediumSquareAt3X.jpg" width="1654"/>
+      <media:credit>KCRA</media:credit>
+      
     </item>
   </channel>
 </rss>
