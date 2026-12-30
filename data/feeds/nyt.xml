@@ -6,13 +6,60 @@
     <description/>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 22:13:17 +0000</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 21:33:33 +0000</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:48:16 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 06:00:05 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
+    <item>
+      <title>Cuba’s Military Suffers From Fuel Shortages and Old Equipment</title>
+      <link>https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html</guid>
+      
+      <description>The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”</description>
+      <dc:creator>Maria Abi-Habib</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 05:01:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Yamil Lage/Agence France-Presse — Getty Images</media:credit>
+      
+    </item>
+    <item>
+      <title>U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders</title>
+      <link>https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html</guid>
+      
+      <description>The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.</description>
+      <dc:creator>Anton Troianovski and Edward Wong</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 01:13:03 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Waltz, Michael (1974- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Territorial Disputes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Venezuela Conflict (2025- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Doug Mills/The New York Times</media:credit>
+      
+    </item>
     <item>
       <title>At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant</title>
       <link>https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html</link>
@@ -20,7 +67,7 @@
       
       <description>In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.</description>
       <dc:creator>Cade Metz</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 21:17:10 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 22:24:29 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wang, Alexandr (Technology Executive)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meta Platforms Inc</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
@@ -32,144 +79,48 @@
       
     </item>
     <item>
-      <title>Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety</title>
-      <link>https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html</guid>
+      <title>How Megaspeed Became a Conduit for Nvidia Chips to China</title>
+      <link>https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html</guid>
       
-      <description>In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.</description>
-      <dc:creator>Cecilia Kang</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 21:31:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House Committee on Energy and Commerce</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meta Platforms Inc</category>
+      <description>Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.</description>
+      <dc:creator>Paul Mozur, Sui-Lee Wee, Tripp Mickle, Ana Swanson and Xinyun Wu</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 21:30:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nvidia Security Controversy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Altman, Samuel H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zuckerberg, Mark E</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Space Exploration Technologies Corp</category>
-    </item>
-    <item>
-      <title>Why Trump Ordered Strikes on Cuba</title>
-      <link>https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html</guid>
-      
-      <description>The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.</description>
-      <dc:creator>Eric Schmitt, Nour Idriss, Thomas Vollkommer, Jeff Ricker and Nikolay Nikolov</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 21:08:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-    </item>
-    <item>
-      <title>U.S. Public Grapples With Trump’s Latest Military Action in Cuba</title>
-      <link>https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html</guid>
-      
-      <description>President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.</description>
-      <dc:creator>Jack Healy, Campbell Robertson and Anna Griffin</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 20:57:15 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Daniel Cole/Reuters</media:credit>
-      
-    </item>
-    <item>
-      <title>Trump’s Strike on Cuba Could Embolden China on Taiwan</title>
-      <link>https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html</guid>
-      
-      <description>Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.</description>
-      <dc:creator>Chris Buckley and Lily Kuo</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 16:47:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Territorial Disputes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>How The New York Times Is Fact-Checking Trump on Cuba Strikes</title>
-      <link>https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html</guid>
-      
-      <description>Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.</description>
-      <dc:creator>Chloe W. Shakin</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 20:01:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Pete Marovich for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea</title>
-      <link>https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html</guid>
-      
-      <description>As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.</description>
-      <dc:creator>Polina Ivanova</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 10:01:46 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sevastopol (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Crimea (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X-v2.jpg" width="1800"/>
-      <media:credit>Planet Labs, via Associated Press</media:credit>
-      
-    </item>
-    <item>
-      <title>Putin Apologized For Missile Over Finland. Here’s What We Know</title>
-      <link>https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</guid>
-      
-      <description>A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.</description>
-      <dc:creator>Ivan Nechepurenko, Polina Ivanova and Johanna Lemola</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 19:39:46 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Aircraft</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Stubb, Alexander (1968- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Finland</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Timo Heikkala/Lehtikuva, via Associated Press</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alibaba Group Holding Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Singapore</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Malaysia</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Matt Rota</media:credit>
+    </item>
+    <item>
+      <title>Portland Names a New Villain in Its Drug Crisis: Recycling</title>
+      <link>https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html</guid>
+      
+      <description>Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.</description>
+      <dc:creator>Anna Griffin</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 20:23:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Poverty</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Recycling of Waste Materials</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drug Abuse and Traffic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homeless Persons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Portland (Ore)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Urban Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Oregon</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Jordan Gale for The New York Times</media:credit>
       
     </item>
     <item>
@@ -197,40 +148,24 @@
       <media:credit>Hayley Watson</media:credit>
     </item>
     <item>
-      <title>Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?</title>
-      <link>https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html</guid>
+      <title>HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.</title>
+      <link>https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html</guid>
       
-      <description>Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.</description>
-      <dc:creator>Gregory Barber</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 15:00:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Birman, Joan (1927- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bharathram, Vasudha</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mathematics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="">Riemann hypothesis</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/Birman-Folo-01-stillpromo/Birman-Folo-01-stillpromo-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Oliver Farshi for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>The 92-Year-Old Mathematician and the Teenage Apprentice</title>
-      <link>https://www.nytimes.com/2026/09/06/science/92-year-old-mathematician-apprentice.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/09/06/science/92-year-old-mathematician-apprentice.html</guid>
-      
-      <description>Joan Birman thought her major discoveries were behind her. Then came an email from a young neighbor — a girl who knew little but wanted to learn.</description>
-      <dc:creator>Gregory Barber</dc:creator>
-      <pubDate>Sun, 06 Sep 2026 10:36:31 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Birman, Joan (1927- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bharathram, Vasudha</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mathematics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Columbia University</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Riverside Drive (Manhattan, NY)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elderly</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">your-feed-science</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/09/06/multimedia/06SCI-MATH-APPRENTICE-stillpromo-hcbg/06SCI-MATH-APPRENTICE-stillpromo-hcbg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Oliver Farshi for The New York Times</media:credit>
+      <description>The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.</description>
+      <dc:creator>Brooks Barnes</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 00:21:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Harry Potter and the Philosopher's Stone (TV Program)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Harry Potter (Fictional Character)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">HBO Max</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ratings (Audience Measurement)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boycotts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transgender</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homosexuality and Bisexuality</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Video Recordings, Downloads and Streaming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Nielsen Media Research</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rowling, J K</category>
     </item>
     <item>
       <title>Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request</title>
@@ -249,50 +184,22 @@
       
     </item>
     <item>
-      <title>The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?</title>
-      <link>https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html</guid>
+      <title>The Pope Got a Surprise Present: A Puppy</title>
+      <link>https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html</guid>
       
-      <description>Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.</description>
-      <dc:creator>Emma G. Fitzsimmons</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 20:35:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Minimum Wage</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wages and Salaries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cost of Living and Affordability</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hochul, Kathleen C</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">City Council (NYC)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/00met-minimum-wage-01-hqtw/00met-minimum-wage-01-hqtw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>James Estrin/The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay</title>
-      <link>https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html</guid>
-      
-      <description>New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.</description>
-      <dc:creator>Benjamin Oreskes</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 13:58:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Seven</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ex-Convicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Security and Warning Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wages and Salaries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hochul, Kathleen C</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/03/nyregion/03met-new-laws-zbml/00met-new-laws-zbml-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Cindy Schultz for The New York Times</media:credit>
+      <description>An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.</description>
+      <dc:creator>Amanda Holpuch and Elisabetta Povoledo</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 22:46:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dogs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Vatican Media, via Reuters</media:credit>
       
     </item>
     <item>
@@ -319,6 +226,60 @@
       <media:credit>Haiyun Jiang/The New York Times</media:credit>
     </item>
     <item>
+      <title>A Houseboat Floated into Logan Airport in Boston</title>
+      <link>https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html</guid>
+      
+      <description>A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.</description>
+      <dc:creator>Mark Arsenault</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 00:14:57 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airports</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Houseboats</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boats and Boating</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29nat-houseboat-lbct/29nat-houseboat-lbct-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Suzanne Kreiter/The Boston Globe, via Associated Press</media:credit>
+      
+    </item>
+    <item>
+      <title>Peace in the Middle East Is Not a Zero-Sum Game</title>
+      <link>https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html</guid>
+      
+      <description>Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.</description>
+      <dc:creator>Dennis B. Ross</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 06:00:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30ross-zvht/30ross-zvht-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Damon Winter/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Xi Jinping Is Creating a Succession Crisis for China</title>
+      <link>https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html</guid>
+      
+      <description>The Chinese leader’s relentless purges might make China ungovernable.</description>
+      <dc:creator>Julian Gewirtz</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 00:00:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Communist Party of China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chen Jining (1964- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Communism (Theory and Philosophy)</category>
+      <media:content height="1645" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-mediumSquareAt3X-v2.jpg" width="1645"/>
+      <media:credit>Maxim Shemetov/Reuters</media:credit>
+    </item>
+    <item>
       <title>5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate</title>
       <link>https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html</guid>
@@ -343,93 +304,6 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Thrift Shops</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg" width="1800"/>
       <media:credit>Pascal Schmidt/Hans Lucas, via Agence France-Presse — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Portland Names a New Villain in Its Drug Crisis: Recycling</title>
-      <link>https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html</guid>
-      
-      <description>Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.</description>
-      <dc:creator>Anna Griffin</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 20:23:58 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Poverty</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Recycling of Waste Materials</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drug Abuse and Traffic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homeless Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Portland (Ore)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Urban Areas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Oregon</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Jordan Gale for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Mark Kelly: Time to Stop This Reckless President</title>
-      <link>https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html</guid>
-      
-      <description>Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.</description>
-      <dc:creator>Mark Kelly</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 18:17:09 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hegseth, Pete</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cuban Missile Crisis (1962)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, John Fitzgerald</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29kelly-qhgl/29kelly-qhgl-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Ioulex for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.</title>
-      <link>https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html</guid>
-      
-      <description>Sisterhood is powerful.</description>
-      <dc:creator>M. Gessen</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 18:44:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Therapy and Rehabilitation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Kidnapping and Hostages</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Graduate Schools and Students</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israeli Settlements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Apartheid (Policy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Research</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Propaganda</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Tsurkov, Elizabeth</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baghdad (Iraq)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iraq</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Clementine Schneidermann for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Pup Max I: The Vatican Has a New Best Friend</title>
-      <link>https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html</guid>
-      
-      <description>Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.</description>
-      <dc:creator>Amanda Holpuch and Elisabetta Povoledo</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 21:10:33 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dogs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pets</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Vatican Media, via Reuters</media:credit>
       
     </item>
   </channel>
