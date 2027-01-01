@@ -5,187 +5,94 @@
     <atom:link href="https://caadfutures2025.hku.hk/ARCH7476/data/feeds/nyt.xml" rel="self" type="application/rss+xml"/>
     <description/>
     <language>en-us</language>
-    <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 16:30:42 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 16:30:02 +0000</pubDate>
+    <copyright>Copyright 2027 The New York Times Company</copyright>
+    <lastBuildDate>Fri, 01 Jan 2027 01:26:54 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 01:21:33 +0000</pubDate>
     <image>
       <title>NYT &gt; Top Stories</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com</link>
     </image>
     <item>
-      <title>How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War</title>
-      <link>https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html</guid>
+      <title>Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War</title>
+      <link>https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html</guid>
       
-      <description>An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.</description>
-      <dc:creator>Farnaz Fassihi</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 11:01:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khamenei, Ali</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Shamkhani, Ali</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assassinations and Attempted Assassinations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic Revolutionary Guards Corps</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme National Security Council (Iran)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Atta Kenare/Agence France-Presse — Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>Trump Weighs New Round of Major Strikes Against Iran</title>
-      <link>https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html</guid>
-      
-      <description>Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.</description>
-      <dc:creator>David E. Sanger, Eric Schmitt and Ronen Bergman</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 03:13:00 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <description>The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.</description>
+      <dc:creator>Tony Romm</dc:creator>
+      <pubDate>Fri, 01 Jan 2027 01:16:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bessent, Scott</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Strait of Hormuz</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ships and Shipping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">live-detached</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Pete Marovich for The New York Times</media:credit>
-      
-    </item>
-    <item>
-      <title>Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes</title>
-      <link>https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html</guid>
-      
-      <description>The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.</description>
-      <dc:creator>Yeganeh Torbati and Sanam Mahoozi</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 15:08:32 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Araghchi, Abbas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Strait of Hormuz</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ships and Shipping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Office of the United States Trade Representative</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Greer, Jamieson L</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States-Mexico-Canada Agreement</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wyden, Ron</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Chris Young/The Canadian Press, via Associated Press</media:credit>
       
     </item>
     <item>
-      <title>Oil Prices Jump on Prospect of U.S. Strikes on Iran</title>
-      <link>https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html</guid>
+      <title>Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</title>
+      <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</guid>
       
-      <description>Reports that President Trump is considering a resumption of attacks have jolted oil traders.</description>
-      <dc:creator>The New York Times</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 13:28:28 +0000</pubDate>
+      <description>Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.</description>
+      <dc:creator>Ian Austen</dc:creator>
+      <pubDate>Fri, 01 Jan 2027 00:21:33 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Strait of Hormuz</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-    </item>
-    <item>
-      <title>Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.</title>
-      <link>https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html</guid>
-      
-      <description>A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.</description>
-      <dc:creator>Cade Metz</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 10:01:21 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mathematics</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maynard, James (1987- )</category>
-      <media:content height="1352" medium="image" url="https://static01.nyt.com/images/2026/12/30/science/30SCI-AI-IDEAS/30SCI-AI-IDEAS-mediumSquareAt3X-v2.png" width="1352"/>
-      <media:credit>Saratta Chuengsatiansup</media:credit>
-    </item>
-    <item>
-      <title>N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More</title>
-      <link>https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html</guid>
-      
-      <description>Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.</description>
-      <dc:creator>Dustin Volz</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 23:00:59 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Security Agency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cryptography, Codes and Ciphers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Commerce</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Virtual Currency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>T.J. Kirkpatrick for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hoekstra, Peter</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Ian Austen/The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana</title>
-      <link>https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html</guid>
+      <title>El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say</title>
+      <link>https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html</guid>
       
-      <description>The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.</description>
-      <dc:creator>Jack Nicas</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 05:01:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez Castro, Raul Guillermo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Yamil Lage/Agence France-Presse, via Pool/Afp Via Getty Images</media:credit>
-      
-    </item>
-    <item>
-      <title>‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy</title>
-      <link>https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html</guid>
-      
-      <description>It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.</description>
-      <dc:creator>Mack Liederman</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 02:56:39 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, John Fitzgerald</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
-      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Sam Schulman/Agence France-Presse — Getty Images</media:credit>
+      <description>In relentless storms, researchers see a preview of a hotter planet with more extreme weather.</description>
+      <dc:creator>David Gelles and Raymond Zhong</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 21:26:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Global Warming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Greenhouse Gas Emissions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parades</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disasters and Emergencies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lutnick, Howard W</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lake Tahoe (Nev)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sierra Nevada Region (US)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Apu Gomes/Agence France-Presse — Getty Images</media:credit>
       
     </item>
     <item>
-      <title>Powerful Storm Batters California, Forcing New Year’s Cancellations</title>
+      <title>California Faces Flooding as Storm Disrupts New Years Plans</title>
       <link>https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html</guid>
       
-      <description>The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.</description>
-      <dc:creator>Nazaneen Ghaffar and Shawn Hubler</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 16:23:52 +0000</pubDate>
+      <description>The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.</description>
+      <dc:creator>Nazaneen Ghaffar, Shawn Hubler and Soumya Karlamangla</dc:creator>
+      <pubDate>Fri, 01 Jan 2027 00:43:13 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
@@ -199,216 +106,51 @@
       
     </item>
     <item>
-      <title>A Month’s Rain in a Few Days: What to Know About California’s Storm</title>
-      <link>https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html</guid>
+      <title>New Year’s 2027: Celebrations Around the World</title>
+      <link>https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html</guid>
       
-      <description>This winter’s El Niño is helping to drive powerful weather systems.</description>
-      <dc:creator>Scott Dance and Raymond Zhong</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 10:01:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Global Warming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Josh Edelson/Associated Press</media:credit>
-      
-    </item>
-    <item>
-      <title>Rose Parade Postponed for First Time Ever as Storms Hit Southern California</title>
-      <link>https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html</guid>
-      
-      <description>Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.</description>
-      <dc:creator>Shawn Hubler</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 05:01:03 +0000</pubDate>
+      <description>See how people across the globe ushered in the new year.</description>
+      <dc:creator>Victor Mather</dc:creator>
+      <pubDate>Fri, 01 Jan 2027 00:56:34 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parades</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rose Bowl (Football Game)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tournament of Roses Assn</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Football (College)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pasadena (Calif)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Damian Dovarganes/Associated Press</media:credit>
-      
-    </item>
-    <item>
-      <title>The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More</title>
-      <link>https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html</guid>
-      
-      <description>What was the best film of the year? We asked you to vote, and while there were overlaps with our critics and experts, you surprised us, too.</description>
-      <dc:creator>Kellina Moore</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 10:01:39 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">28 Years Later: The Bone Temple (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">All of a Sudden (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Backrooms (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Behemoth! (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Blue Heron (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Club Kid (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Digger (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Elsinore (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Disclosure Day (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Fatherland (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Fjord (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">I Love Boosters (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">I Play Rocky (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Josephine (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">La Bola Negra (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">La Gradiva (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Michael (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Minotaur (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">NAZA (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Once Upon a Time in Harlem (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Obsession (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Paper Tiger (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Possible Love (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Pressure (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Primetime (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Project Hail Mary (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Resident Evil (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Send Help (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Invite (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Tuner (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Sense and Sensibility (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Spider-Man: Brand New Day (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Teenage Sex and Death at Camp Miasma (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Tender Loving Care (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Christophers (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Debut (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Devil Wears Prada 2 (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Drama (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The History of Concrete (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Odyssey (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Only Living Pickpocket in New York (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Sheep Detectives (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Tony (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Toy Story 5 (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Wicker (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Wild Horse Nine (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Wildwood (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">You Can See Everything (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Your Mother Your Mother Your Mother (Movie)</category>
-      <media:content height="1080" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31cul-reader-movie-picks-tlvb/31cul-reader-movie-picks-tlvb-mediumSquareAt3X.jpg" width="1080"/>
-      <media:credit>Netflix</media:credit>
-      
-    </item>
-    <item>
-      <title>The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More</title>
-      <link>https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html</guid>
-      
-      <description>From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.</description>
-      <dc:creator>The New York Times</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 15:39:14 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Documentary Films and Programs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Artificial (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Backrooms (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Behemoth! (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Club Kid (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Elsinore (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Fjord (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">I Play Rocky (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Obsession (2025) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Once Upon a Time in Harlem (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Pillion (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Possible Love (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Primetime (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Project Hail Mary (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Send Help (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Spider-Man: Brand New Day (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Teenage Sex and Death at Camp Miasma (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Christophers (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Debut (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Drama (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Invite (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The Odyssey (2026) (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Wicker (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Wild Horse Nine (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">You Can See Everything (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Your Mother Your Mother Your Mother (Movie)</category>
-    </item>
-    <item>
-      <title>Inside Ukraine’s Largest Counteroffensive of the Year</title>
-      <link>https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</guid>
-      
-      <description>Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.</description>
-      <dc:creator>Constant Méheut, Olha Konovalova and Johanna-Maria Fritz</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 15:44:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Drapatyi, Mykhailo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Dnipropetrovsk (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Donetsk (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Zaporizhzhia (Ukraine)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg" width="1800"/>
-      
-    </item>
-    <item>
-      <title>Stock Investors Survived 2026, but Few of Their Early Assumptions Did</title>
-      <link>https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html</guid>
-      
-      <description>Entering the final trading day, the S&amp;P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.</description>
-      <dc:creator>Joe Rennison, Aruni Soni and Christine Zhang</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 10:01:26 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor's 500-Stock Index</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Interest Rates</category>
-      <media:content height="1000" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-08-stock-market-yearend-index/2026-12-08-stock-market-yearend-index-mediumSquareAt3X-v14.png" width="1000"/>
-      <media:credit>Christine Zhang/The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Rally or Roller Coaster? What Could Make or Break Markets in 2027.</title>
-      <link>https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html</guid>
-      
-      <description>Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.</description>
-      <dc:creator>Bernhard Warner</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 09:31:43 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Seven</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor's 500-Stock Index</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Economy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Reserve System</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Edgar Su/Reuters</media:credit>
+    </item>
+    <item>
+      <title>What Are You Doing New Year’s Eve?</title>
+      <link>https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html</guid>
+      
+      <description>Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.</description>
+      <dc:creator>Ed Shanahan</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 10:01:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29db-nyse-cmlf/29db-nyse-cmlf-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Agence France-Presse — Getty Images</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parties (Social)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parks and Other Recreation Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Transit Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cohen, Andy (1968- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cooper, Anderson</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mamdani, Zohran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Times Square and 42nd Street (Manhattan, NY)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Ted Shaffrey/Associated Press</media:credit>
       
     </item>
     <item>
-      <title>Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects</title>
+      <title>Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control</title>
       <link>https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html</guid>
       
-      <description>The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.</description>
-      <dc:creator>Emily Badger and Claire Moses</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 16:10:28 +0000</pubDate>
+      <description>The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.</description>
+      <dc:creator>Emily Badger</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 23:45:29 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Capital Planning Commission</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reyes, Ana C</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
@@ -416,40 +158,163 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Washington (DC)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31xp-dc-planning-01-lfpz/31xp-dc-planning-01-lfpz-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Pete Marovich for The New York Times</media:credit>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Doug Mills/The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead</title>
-      <link>https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html</guid>
+      <title>Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.</title>
+      <link>https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html</guid>
       
-      <description>At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.</description>
-      <dc:creator>Showkat Nanda, Hari Kumar and Jeremy W. Peters</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 13:36:41 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Avalanches</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kashmir</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kashmir and Jammu (India)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Reuters</media:credit>
+      <description>In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.</description>
+      <dc:creator>Erica L. Green and Maxine Joselow</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 22:59:52 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Environmental Protection Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zeldin, Lee M</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Kenny Holston/The New York Times</media:credit>
       
     </item>
     <item>
-      <title>Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest</title>
-      <link>https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html</guid>
+      <title>In a Washington Suburb, an End to a War Over Décor</title>
+      <link>https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html</guid>
       
-      <description>An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.</description>
-      <dc:creator>Kevin Fixler and Mike Baker</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 01:26:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Murders, Attempted Murders and Homicides</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kohberger, Bryan C</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">University of Idaho</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Forensic Science</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/00nat-kohberger-vqcp/00nat-kohberger-vqcp-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Kyle Green/Associated Press</media:credit>
+      <description>Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.</description>
+      <dc:creator>Elizabeth Williamson</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 20:21:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homeowners' Associations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Capone, Frank M (1974- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Alexandria (Va)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Real Estate and Housing (Residential)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suburbs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Potomac Yard Homeowners Association</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Caroline Gutman for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Don’t Tread on Frank: How One Man’s Yard Became a Battlefield</title>
+      <link>https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html</guid>
+      
+      <description>The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.</description>
+      <dc:creator>Elizabeth Williamson</dc:creator>
+      <pubDate>Wed, 19 Nov 2025 10:00:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Homeowners' Associations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Alexandria (Va)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Capone, Frank M (1974- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Real Estate and Housing (Residential)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Suits and Litigation (Civil)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2025/11/06/us/politics/dc-hoa-1/dc-hoa-1-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Caroline Gutman for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court</title>
+      <link>https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html</guid>
+      
+      <description>In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.</description>
+      <dc:creator>Adam Liptak</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 23:09:09 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Constitution (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Black, Hugo L</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Roberts, John G Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Taft, William Howard</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Truman, Harry S</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Eric Lee for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother</title>
+      <link>https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html</guid>
+      
+      <description>Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.</description>
+      <dc:creator>Pam Belluck and Sarah Rice</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 15:09:02 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Amyotrophic Lateral Sclerosis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Death and Dying</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Voice and Speech</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/00ALS-EVAN-newedit-01-fwlc/00ALS-EVAN-newedit-01-fwlc-mediumSquareAt3X.jpg" width="1800"/>
+      
+    </item>
+    <item>
+      <title>TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence</title>
+      <link>https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html</guid>
+      
+      <description>“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.</description>
+      <dc:creator>Michael S. Schmidt, Adam Goldman and Aric Toler</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 23:03:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legal Profession</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Wilmer Cutler Pickering Hale and Dorr LLP</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31dc-spy-lgmh/31dc-spy-lgmh-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Andrew Mangum for The New York Times</media:credit>
+      
+    </item>
+    <item>
+      <title>Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel</title>
+      <link>https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html</guid>
+      
+      <description>Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.</description>
+      <dc:creator>David M. Halbfinger and Johnatan Reiss</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 18:14:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jerusalem (Israel)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Ronen Zvulun/Reuters</media:credit>
+      
+    </item>
+    <item>
+      <title>Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died</title>
+      <link>https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html</guid>
+      
+      <description>With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.</description>
+      <dc:creator>Fred Monyak</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 20:34:16 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">White, Terri (1953-2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Music</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Theater (Broadway)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Barnum (Play)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Finian's Rainbow (Play)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Piotr Redlinski for The New York Times</media:credit>
       
     </item>
     <item>
@@ -480,41 +345,28 @@
       <dc:creator>Nadja Spiegelman and Bruno Zocca</dc:creator>
       <pubDate>Thu, 31 Dec 2026 14:56:26 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Happiness</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dehydration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pepin, Jacques (1935- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">iPhone</category>
     </item>
     <item>
-      <title>What You Followed</title>
-      <link>https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html</guid>
+      <title>Newsom Opts California Into Trump’s Federal School Choice Program</title>
+      <link>https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html</guid>
       
-      <description>We look back at the year’s most-read stories.</description>
-      <dc:creator>Jillian Rayfield</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 10:49:56 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times</category>
-    </item>
-    <item>
-      <title>Tour Bus Crash in Turkey Kills at Least 23</title>
-      <link>https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html</guid>
-      
-      <description>In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.</description>
-      <dc:creator>Safak Timur</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 13:00:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic Accidents and Safety</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Buses</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Turkey</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Georgia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-turkey-bus-fzvt/31int-turkey-bus-fzvt-mediumSquareAt3X.jpg" width="1800"/>
-      <media:credit>Ihlas News Agency, via Reuters</media:credit>
+      <description>Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.</description>
+      <dc:creator>Dana Goldstein</dc:creator>
+      <pubDate>Fri, 01 Jan 2027 01:16:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Private and Sectarian Schools</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vouchers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Education (K-12)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Governors (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Taxes (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Moore, Wes (1978- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Newsom, Gavin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pritzker, J B</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Shapiro, Josh (1973- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg" width="1800"/>
+      <media:credit>Jamie Kelter Davis for The New York Times</media:credit>
       
     </item>
   </channel>
